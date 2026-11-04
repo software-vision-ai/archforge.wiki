@@ -1,0 +1,49 @@
+This page is for maintainers. It says where this guide's text and pictures come from, and how to
+refresh them when a feature changes.
+
+## What lives where
+
+- **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
+  each kind, and working with an agent. It leaves details to the manual.
+- **The [user manual](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/README.md)**,
+  in `docs/manual/` of the repository, covers every screen and option, together with the setup for
+  agents and builds. It changes in the same pull request as the feature it describes, so it is
+  always current.
+
+## The pictures refresh themselves
+
+Every picture in this guide is loaded from the latest release:
+
+```text
+https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-<name>-<light|dark>.png
+```
+
+`<name>` is `home`, `er-diagram`, `class-diagram` or `generate`. Each page shows the light picture,
+or the dark one when the reader's system is set to dark, as the README does.
+
+The release workflow renders these pictures from the release's own commit
+(`cargo xtask screens --gallery`) and attaches them to every release; no draft is made unless
+they render. So when a new release is published, every picture here shows that release, and
+nothing is committed to this wiki. `docs/releasing.md`, under *Screenshots*, says how they are made
+and how to attach them to a release that lacks them.
+
+To show a different screen, change `GALLERY` in `xtask/src/screens.rs` and the README's gallery
+first (a test keeps the two in step). Then use the new name here.
+
+## When a feature changes
+
+1. Change the app and the manual together, in one pull request, as usual.
+2. If the change alters a step on these pages, such as a button's name, a dialog's order or a
+   shortcut, edit the page here once the release that ships it is published. Until then the
+   guide keeps describing the release people can download.
+3. Follow the changed steps once in the released app, from a new project to **Saved**.
+4. Open each changed page, and see that its pictures load in both a light and a dark appearance.
+
+The wiki is a Git repository of its own:
+
+```sh
+git clone https://github.com/software-vision-ai/archforge.wiki.git
+```
+
+Each page is one Markdown file named after its title. `_Sidebar.md` is the navigation shown beside
+every page, and `_Footer.md` is the line under it.

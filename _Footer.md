@@ -1,0 +1,1 @@
+The pictures come from the [latest release](https://github.com/software-vision-ai/archforge/releases/latest). For every screen and option, see the [user manual](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/README.md).
