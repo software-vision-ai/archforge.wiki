@@ -1,9 +1,9 @@
 Welcome to the Archforge guide.
 
 **Archforge** is a free software modelling tool for macOS, Windows and Linux. You describe a
-software system as a model and draw it on diagrams, by yourself or together with an AI agent. The
-agent works in the same open model as you, every change it makes appears on screen as it happens,
-and you can undo any of them.
+software system as a model and draw it on diagrams, by yourself or, on macOS and Linux, together
+with an AI agent. The agent works in the same open model as you, every change it makes appears on
+screen as it happens, and you can undo any of them.
 
 Today a model can hold two aspects of a system:
 
