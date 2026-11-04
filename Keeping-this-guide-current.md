@@ -5,6 +5,11 @@ refresh them when a feature changes.
 
 - **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
   each kind, and working with an agent. It leaves details to the manual.
+- **One description of Archforge** is used everywhere: a software modelling tool, where class
+  modelling is the first area and a system's databases are one more aspect of it. Say what exists
+  today apart from what is planned; the manual's
+  [What Archforge is](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/01-introduction.md)
+  lists both.
 - **The [user manual](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/README.md)**,
   in `docs/manual/` of the repository, covers every screen and option, together with the setup for
   agents and builds. It changes in the same pull request as the feature it describes, so it is

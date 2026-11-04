@@ -2,8 +2,8 @@
 
 - [[Home]]
 - [[Getting started]]
-- [[Your first ER diagram]]
 - [[Your first class diagram]]
+- [[Your first ER diagram]]
 - [[Working with an AI agent]]
 
 **More**

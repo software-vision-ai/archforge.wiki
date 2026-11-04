@@ -1,7 +1,7 @@
-A UML class diagram draws a class model: classes with their attributes and operations, and the
-relationships between them. On this page you make two classes, *Customer* and *Order*, where a
-customer places many orders. Start in the project from [[Getting started]]; it can hold this model
-beside an ER model.
+A UML class diagram shows the structure of a software system: its classes with their attributes
+and operations, and the relationships between them. Class modelling is where Archforge's
+development started. On this page you make two classes, *Customer* and *Order*, where a customer
+places many orders. Start in the project from [[Getting started]].
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-class-diagram-dark.png">
@@ -64,7 +64,7 @@ number of orders. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redo
 
 ## Next
 
-- Try the other kind of diagram: **[[Your first ER diagram]]**.
+- Model the database behind these classes: **[[Your first ER diagram]]**.
 - Ask an agent to extend the model: **[[Working with an AI agent]]**.
 - Operations' parameters, generalizations, dependencies, packages and their own diagrams:
   [A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)

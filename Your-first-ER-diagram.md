@@ -1,6 +1,8 @@
-An ER diagram designs a relational database: tables, their columns and keys, and the
-relationships between them. On this page you make a schema *Shop* with two tables, *Customer* and
-*Order*, where one customer places many orders. Start in the project from [[Getting started]].
+Most software systems keep their data in a database, and Archforge models it as one more aspect
+of the system, beside its classes. An ER diagram shows a relational database: tables, their
+columns and keys, and the relationships between them. On this page you make a schema *Shop* with
+two tables, *Customer* and *Order*, where one customer places many orders. Start in the project
+from [[Getting started]]; it can hold this beside the classes of [[Your first class diagram]].
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-er-diagram-dark.png">
@@ -60,7 +62,7 @@ key Archforge made for you. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shi
 
 ## Next
 
-- Try the other kind of diagram: **[[Your first class diagram]]**.
+- Model the classes of the same system: **[[Your first class diagram]]**.
 - Let an agent write the SQL for this schema: **[[Working with an AI agent]]**.
 - Columns' types and flags, checks, indexes, domains, enum types, subtypes, sequences and views:
   [A first ER model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/04-er-model.md)

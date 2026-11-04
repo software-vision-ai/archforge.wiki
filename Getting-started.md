@@ -71,8 +71,9 @@ Until you save, the status bar at the bottom says *Unsaved changes*. Afterwards 
 
 ## Next
 
-Make your first diagram: **[[Your first ER diagram]]** for a database, or
-**[[Your first class diagram]]** for a class model. Both can live in the project you just made.
+Start modelling your system: **[[Your first class diagram]]** for its classes, or
+**[[Your first ER diagram]]** for its database. Both live in the project you just made, as two
+aspects of the same system.
 
 More on projects, saving and the workspace:
 [Getting started](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/02-getting-started.md)
