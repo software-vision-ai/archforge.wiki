@@ -297,7 +297,7 @@ Caption: The shop's class model, finished. -->
 
 - When to use which kind of element, and answers to common questions:
   **[[Glossary and common questions]]**.
-- A short overview of everything new: **[[What's new in 0.12.0]]**.
+- A short overview of everything new: **[[What's new in 0.12.0|New-in-0.12.0]]**.
 - The other ways to do each step, and the rules behind them: the
   [reference](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#reference)
   in the manual.

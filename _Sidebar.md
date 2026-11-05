@@ -10,7 +10,7 @@
 
 **New in 0.12.0**
 
-- [[What's new in 0.12.0]]
+- [[What's new in 0.12.0|New-in-0.12.0]]
 
 **More**
 

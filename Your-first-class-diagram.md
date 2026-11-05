@@ -116,7 +116,7 @@ it.
 ## Next
 
 - Give an order a status, a total in money and a way to be paid, all new in 0.12.0:
-  **[[Grow your class model]]**. A short overview is in **[[What's new in 0.12.0]]**.
+  **[[Grow your class model]]**. A short overview is in **[[What's new in 0.12.0|New-in-0.12.0]]**.
 - Look up a word: **[[Glossary and common questions]]**.
 - Model the database behind these classes: **[[Your first ER diagram]]**.
 - Ask an agent to extend the model: **[[Working with an AI agent]]**.

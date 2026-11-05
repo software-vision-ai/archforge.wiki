@@ -46,7 +46,7 @@ Most pages take a few minutes. The pages are also listed in the sidebar.
 Class diagrams now hold interfaces, enumerations, data types, your own primitive types,
 association classes, and more facts about each attribute.
 
-- **[[What's new in 0.12.0]]**: a short tour of each, with an everyday example.
+- **[[What's new in 0.12.0|New-in-0.12.0]]**: a short tour of each, with an everyday example.
 - **[[Grow your class model]]**: make each one yourself, on the shop from your first class
   diagram.
 - **[[Glossary and common questions]]**: the words in plain language, and when to use what.
