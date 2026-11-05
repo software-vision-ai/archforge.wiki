@@ -4,7 +4,8 @@ refresh them when a feature changes.
 ## What lives where
 
 - **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
-  each kind, and working with an agent. It leaves details to the manual.
+  each kind, growing the class model, a glossary, and working with an agent. A *What's new* page
+  tours each release's new features. It leaves details to the manual.
 - **One description of Archforge** is used everywhere: a software modelling tool, where class
   modelling is the first area and a system's databases are one more aspect of it. Say what exists
   today apart from what is planned; the manual's

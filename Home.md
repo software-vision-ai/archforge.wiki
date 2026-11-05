@@ -8,8 +8,9 @@ screen as it happens, and you can undo any of them.
 Today a model can hold two aspects of a system:
 
 - **Its classes**, on UML class diagrams: classes with their attributes and operations, grouped
-  in packages, and the relationships between them. Class modelling is where Archforge's
-  development started.
+  in packages, and the relationships between them. A class diagram also holds interfaces,
+  enumerations, data types and primitive types. Class modelling is where Archforge's development
+  started.
 - **Its databases**, on ER diagrams: tables with their columns and keys, and the relationships
   between them. A database is one part of a software system, so it lives in the same model.
 
@@ -30,12 +31,25 @@ the details of what you selected on the right.*
 
 1. **[[Getting started]]**: install Dolt and Archforge, create a project, and save it.
 2. Model your first part of a system, whichever you need first:
-   - **[[Your first class diagram]]**: two classes, an attribute, and an association between them.
+   - **[[Your first class diagram]]**: two classes, their attributes, and an association between
+     them.
    - **[[Your first ER diagram]]**: the database behind them: two tables, their keys, and the
      relationship between them.
-3. **[[Working with an AI agent]]**: what an agent can do in your model, and how to hand it work.
+3. **[[Grow your class model]]**: add an enumeration, a data type, a primitive type, an
+   interface and an association class to your classes, step by step.
+4. **[[Working with an AI agent]]**: what an agent can do in your model, and how to hand it work.
 
-Each page takes a few minutes. The pages are also listed in the sidebar.
+Most pages take a few minutes. The pages are also listed in the sidebar.
+
+## New in 0.12.0
+
+Class diagrams now hold interfaces, enumerations, data types, your own primitive types,
+association classes, and more facts about each attribute.
+
+- **[[What's new in 0.12.0]]**: a short tour of each, with an everyday example.
+- **[[Grow your class model]]**: make each one yourself, on the shop from your first class
+  diagram.
+- **[[Glossary and common questions]]**: the words in plain language, and when to use what.
 
 ## Want more detail?
 
