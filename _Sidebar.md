@@ -8,6 +8,16 @@
 - [[Working with an AI agent]]
 - [[Glossary and common questions]]
 
+**New in 0.13.0**
+
+- [[What's new in 0.13.0|New-in-0.13.0]]
+- [[Associations that say more]]
+- [[Group kinds and nest types]]
+- [[Static, final and leaf|Static-final-and-leaf]]
+- [[Reuse a class with a template]]
+- [[Record rules with constraints]]
+- [[Your own modelling conventions]]
+
 **New in 0.12.0**
 
 - [[What's new in 0.12.0|New-in-0.12.0]]

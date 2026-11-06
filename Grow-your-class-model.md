@@ -53,8 +53,9 @@ You use four places on this page.
   tool, so your next click on the canvas places a card of that kind.
 - **The Relationship tool** is in the same bar, after the **Package** tool (the folder). It draws
   a line from one card to another. Its chevron opens a menu of kinds of line. Choosing a kind
-  there also picks the tool. **Interface realization** and **Association class** are at the
-  bottom, below a divider.
+  there also picks the tool. **Interface realization** and **Association class** are below a
+  divider. Below a second divider are **N-ary association** and **Template binding**, which you
+  don't need on this page.
 - **Properties** is the panel on the right. It shows what you selected, in sections such as
   **Attributes**, **Operations** and **Literals**. Each row has a pencil that opens its editor.
 - **Models** is the list on the left. It shows everything in your model as a tree, whether or
@@ -69,10 +70,11 @@ You use four places on this page.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-relate-kinds-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-relate-kinds-light.png" alt="The Relationship tool's menu open over Customer and Order: Association highlighted, the other kinds of line under it, and Interface realization and Association class below a divider." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-relate-kinds-light.png" alt="The Relationship tool's menu open over Customer and Order: Association highlighted, the other kinds of line under it, Interface realization and Association class below a divider, and N-ary association and Template binding below another." width="100%">
 </picture>
 
-*The Relationship tool's menu. The two new kinds of line are at the bottom.*
+*The Relationship tool's menu. This page uses Interface realization and Association class, below
+the first divider.*
 
 After it places a card or draws a line, the bar goes back to **Select**. The tool remembers its
 kind, though: choose it again to place another card of the same kind. (When you start Archforge
@@ -196,7 +198,7 @@ The card says `«interface»` above its name, and has the same two compartments 
 *interface realization* from the class to the interface.
 
 1. Open the chevron beside the **Relationship** tool.
-2. Choose **Interface realization**, below the divider.
+2. Choose **Interface realization**, below the first divider.
 3. Press on *Order*, drag onto *Payable*, and let go.
 
 A dashed line now joins them, with a hollow triangle at *Payable*. While the line is selected, the
@@ -225,7 +227,7 @@ between the order and the product. A link with facts of its own is an *associati
 **Then draw the association class**
 
 1. Open the chevron beside the **Relationship** tool.
-2. Choose **Association class**, the last row.
+2. Choose **Association class**, just below **Interface realization**.
 3. Press on *Order*, drag onto *Product*, and let go. A line joins them, and a card appears above
    the line's middle with its name ready to type.
 4. Type *OrderLine* and press Enter.
@@ -296,13 +298,18 @@ Press ⌘S (Ctrl S). The status bar at the bottom says **Saved**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, Payable and OrderLine above them, and Email, OrderStatus and Money below, with every element listed in Models." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, Payable and OrderLine above them, and Email, OrderStatus and Money below, with two rules about Order beside its card and every element listed in Models." width="100%">
 </picture>
 
-*The shop's class model, finished.*
+*The shop's class model, finished. The picture also shows two rules about Order, in braces and in
+a note: [[Record rules with constraints]] adds them.*
 
 ## Next
 
+- **Go further.** Your model is ready for the features new in 0.13.0, each on its own short page:
+  find an item by a key, group the kinds of a class, reuse a class as a template, record rules,
+  and more. Start with **[[What's new in 0.13.0|New-in-0.13.0]]**, or go straight to
+  **[[Associations that say more]]**.
 - When to use which kind of element, and answers to common questions:
   **[[Glossary and common questions]]**.
 - A short overview of everything new: **[[What's new in 0.12.0|New-in-0.12.0]]**.

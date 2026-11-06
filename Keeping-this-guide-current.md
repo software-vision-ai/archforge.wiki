@@ -5,7 +5,8 @@ refresh them when a feature changes.
 
 - **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
   each kind, growing the class model, a glossary, and working with an agent. A *What's new* page
-  tours each release's new features. It leaves details to the manual.
+  tours each release's new features, and short step-by-step pages, organised by what the reader
+  wants to do, take them further. It leaves details to the manual, and links to its sections.
 - **One description of Archforge** is used everywhere: a software modelling tool, where class
   modelling is the first area and a system's databases are one more aspect of it. Say what exists
   today apart from what is planned; the manual's
@@ -24,11 +25,21 @@ Every picture in this guide is loaded from the latest release:
 https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-<name>-<light|dark>.png
 ```
 
-`<name>` is `home`, `er-diagram`, `class-diagram` or `generate`, or one of the guide screens used
-by [[Grow your class model]] and [[New in 0.12.0]]: `guide-classifier-kinds`, `guide-relate-kinds`,
-`guide-literals`, `guide-data-type`, `guide-primitive-type`, `guide-realization`,
-`guide-association-class`, `guide-modifiers` and `guide-result`. Each page shows the light picture,
-or the dark one when the reader's system is set to dark, as the README does.
+`<name>` is `home`, `er-diagram`, `class-diagram` or `generate`, or one of the guide screens:
+
+- used by [[Grow your class model]] and [[What's new in 0.12.0|New-in-0.12.0]]:
+  `guide-classifier-kinds`, `guide-relate-kinds`, `guide-literals`, `guide-data-type`,
+  `guide-primitive-type`, `guide-realization`, `guide-association-class`, `guide-modifiers` and
+  `guide-result`;
+- used by the 0.13.0 pages, [[What's new in 0.13.0|New-in-0.13.0]] and the step-by-step pages it
+  links to: `guide-constraints`, `guide-static`, `guide-qualifier`, `guide-nary`,
+  `guide-generalization-set`, `guide-final-leaf`, `guide-nested`, `guide-template`,
+  `guide-template-binding`, `guide-profile` and `guide-stereotype`.
+
+The guide screens build up one example, the *Commerce* model of the manual's chapter
+[A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md),
+so `guide-result` shows that chapter's finished model, its rules included. Each page shows the
+light picture, or the dark one when the reader's system is set to dark, as the README does.
 
 The release workflow renders these pictures from the release's own commit
 (`cargo xtask screens --gallery`) and attaches them to every release; no draft is made unless

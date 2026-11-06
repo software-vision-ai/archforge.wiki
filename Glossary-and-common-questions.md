@@ -1,8 +1,13 @@
 This page explains the words you meet on a class diagram, in plain language, and answers the
 questions people new to UML often ask. The examples come from the shop in
-[[Your first class diagram]] and [[Grow your class model]].
+[[Your first class diagram]] and [[Grow your class model]], and from the pages on what is
+[[new in 0.13.0|New-in-0.13.0]]. When Archforge refuses a change, see
+[When Archforge refuses a change](#when-archforge-refuses-a-change) at the end.
 
 ## Glossary
+
+**Applied profile.** A profile that a package allows its elements to use. Once the root package
+applies *Persistence*, every element in it may carry *Persistence*'s stereotypes.
 
 **Association.** A line that says two classes are linked: a customer *places* orders. Each end of the line can have a role, a multiplicity, and an arrow.
 
@@ -11,6 +16,10 @@ the line. *OrderLine* links an order and a product, and holds the *quantity*.
 
 **Attribute.** A fact that every instance of a class holds, such as an order's *number*. On a
 card it reads as its name, then its type: `number : Integer`.
+
+**Binding.** Short for *template binding*: a dashed line, marked `«bind»`, from a class to a
+template. It says the class is that template with its blanks filled in: *OrderRepository* binds
+*Repository* with *T* as *Order*. See [[Reuse a class with a template]].
 
 **Built-in type.** A type that comes with Archforge: *String* (text), *Integer* (a whole
 number), *Real* (a number such as 2.5), *Boolean* (true or false) and *UnlimitedNatural* (a whole number of
@@ -27,6 +36,17 @@ interface, an enumeration, a data type or a primitive type.
 **Compartment.** An area on a card, below its name. A class card has one for attributes and one
 for operations; an enumeration card has one for its literals.
 
+**Complete.** Said of a generalization set: every instance of the general class is one of its
+more specific kinds. Every payment is a card payment, a bank transfer or a wallet payment. The
+opposite is **Incomplete**: there may be other kinds.
+
+**Constrained element.** An element a constraint is about. *paidInFull* constrains *Order* and
+*OrderStatus*.
+
+**Constraint.** A rule written into the model, such as `number > 0`, in any language: OCL, plain
+English or another. Archforge keeps its text and the elements it is about, and never evaluates
+it. See [[Record rules with constraints]].
+
 **Data type.** A value made of parts, with no identity of its own. Two amounts of 5 euros are the
 same value, so *Money* is a data type.
 
@@ -38,14 +58,26 @@ classifiers.
 **Derived.** A value worked out from other values, such as a total from its parts. The card shows
 `/` before its name.
 
+**Disjoint.** Said of a generalization set: no instance is two of its kinds at once. A payment is
+made one way only. The opposite is **Overlapping**: one instance may be several kinds.
+
 **Draft row.** An empty row on a card that you type a new attribute, operation or literal into.
 ⌘↩ (Ctrl Enter) opens one.
 
 **Enumeration.** A type whose values come from a fixed list of names, such as *OrderStatus*:
 *Placed*, *Paid*, *Shipped* or *Cancelled*.
 
+**Final.** A class, or another classifier, that nothing may be a more specific kind of. You tick
+**No subclasses (final)** in its **Properties**, and the card shows `{final}` after its name. See
+[[Static, final and leaf|Static-final-and-leaf]].
+
 **Generalization.** A solid line with a hollow triangle: one element is a more specific kind of
 another, as a card payment is a kind of payment.
+
+**Generalization set.** A group of generalizations to one class, which says whether they cover
+every case (**Complete**) and whether they may overlap (**Disjoint**). Drawn as a dashed line
+across them, with a label such as `method {complete, disjoint}`. See
+[[Group kinds and nest types]].
 
 **Instance.** One real thing described by a class. Each customer of your shop is one instance
 of *Customer*.
@@ -56,9 +88,16 @@ they work. *Payable* promises the operation *pay*.
 **Interface realization.** A dashed line with a hollow triangle, from a class to an interface. It
 says the class keeps the interface's promise: *Order* realizes *Payable*.
 
+**Leaf.** A member that a more specific class may inherit, but not replace. You tick
+**No redefinition (leaf)** in its editor, and the card shows `{leaf}` after it. A class can be
+leaf too. Not the same as final: see [[Static, final and leaf|Static-final-and-leaf]].
+
 **Literal.** One of the names in an enumeration's list, such as *Paid*.
 
 **Member.** An attribute or an operation of a class, or a literal of an enumeration.
+
+**Metaclass.** UML's own name for a kind of element, such as *Class*, *Operation* or *Association*.
+A stereotype says which metaclasses it extends, that is, which kinds of element it can go on.
 
 **Model.** Everything you describe about your software. Each element exists once in the model,
 however many diagrams show it.
@@ -66,10 +105,22 @@ however many diagrams show it.
 **Multiplicity.** How many instances take part at one end of an association: `1` means exactly
 one, `*` means any number, including none, and `1..5` means one to five.
 
+**N-ary association.** An association that joins three or more classes at once, drawn as a diamond
+with a leg to each. *recommends* joins *Customer*, *Product* and *Catalog*. See
+[[Associations that say more]].
+
 **Navigable.** An end of an association you can follow the link to. It shows as an open arrow.
+
+**Nested classifier.** A type that a class owns, rather than a package. *OrderStatus*, nested in
+*Order*, is listed under *Order* in **Models**. See [[Group kinds and nest types]].
 
 **Operation.** Something an instance can do, such as paying. On a card it reads as
 `pay() : Boolean`: its name, `()`, then its *return type*, what it gives back.
+
+**Ordered.** For something that holds several values: the values keep their order, as in a list.
+
+**Owner.** What holds an element. A classifier's **Owner**, in its **Properties**, is a package or
+a class. Pick a class there to nest it.
 
 **Package.** A group of elements, like a folder. Every class model has one *root package*, named
 after your project, that holds everything you don't put in a package of your own.
@@ -77,7 +128,8 @@ after your project, that holds everything you don't put in a package of your own
 **Primitive type.** A plain, single value with a name of its own, with nothing inside it, such as
 *Email*. The built-in types are primitive types too.
 
-**Ordered.** For something that holds several values: the values keep their order, as in a list.
+**Profile.** A package for your own additions to UML: it holds your stereotypes. *Persistence*
+holds *Entity*. See [[Your own modelling conventions]].
 
 **Property.** An attribute, or an end of an association. Both have a name, a type and a
 multiplicity. You set an attribute's multiplicity in its editor in **Properties**.
@@ -85,16 +137,41 @@ multiplicity. You set an attribute's multiplicity in its editor in **Properties*
 **Property modifier.** An extra fact about a property, such as **Read only** or a **Default
 value**. You set them in the property's editor in **Properties**.
 
+**Qualified association.** An association with a qualifier on one of its ends.
+
+**Qualifier.** A value that picks out the items at the other end of an association, such as an
+order's *number*. One customer and one number pick at most one order. Drawn as a small box against
+the class that does the looking up. See [[Associations that say more]].
+
 **Read only.** A value that cannot change once it is set, such as an order's *number*. The card
 shows `{readOnly}` after it.
+
+**Redefine.** To replace, in a more specific class, a member it inherits, with one of its own.
+You name the member it replaces under **Redefines** in the attribute's editor.
 
 **Return type.** What an operation gives back, such as *Boolean* (true or false) for *pay*.
 
 **Role.** The name an association's end has, as seen from the other class: a customer's
 *orders*.
 
-**Static.** A value that belongs to the class as a whole, not to each instance. The card does not
-mark it yet.
+**Specialise.** To be a more specific kind of another element. *CardPayment* specialises
+*Payment*: a generalization runs from it to *Payment*.
+
+**Static.** A member that belongs to the class as a whole, not to each instance, such as the
+counter that hands out order numbers. The card underlines its row.
+
+**Stereotype.** A word of your own, with values of its own, that you put on elements: *Order* is
+an *«Entity»* stored in the table *orders*. Kept in a profile. See
+[[Your own modelling conventions]].
+
+**Substitution.** In a template binding, one blank filled in: *T* with *Order*.
+
+**Template.** A class, an interface or a data type written with blanks for types, so that it
+works for many types. *Repository* holds items of some type *T*. See
+[[Reuse a class with a template]].
+
+**Template parameter.** One of a template's blanks, such as *T* or *Key*. It stands for a class,
+an interface, a data type, an enumeration or a primitive type, and may have a default.
 
 **Type.** What kind of value an attribute holds, or what an operation gives back. A type can be a
 class, an interface, an enumeration, a data type or a primitive type.
@@ -191,14 +268,81 @@ allows more, such as `*`, `1..*` or `0..5`. You set that in the attribute's edit
 **Properties**, under **Multiplicity**; the card then shows it in brackets, as in
 `phones : String [1..*]`.
 
-### I ticked Static, and the card looks the same. Why?
+### How can I tell that a member is static?
 
-A static attribute belongs to the class as a whole, not to each instance. The card does not mark
-it yet. The setting is kept in the model, and the attribute's editor shows it.
+Its row is underlined, on the card and in **Properties**. A static member belongs to the class as
+a whole, not to each instance. (Before version 0.13.0, the card didn't mark it.)
+
+### What is the difference between final and leaf?
+
+Both stop something, but different things. **Final** is about kinds: nothing may be a more
+specific kind of a final class. **Leaf** is about members: a more specific class may inherit a
+leaf member, but not replace it. A final class can have members that are not leaf, and a class
+with leaf members can still have more specific kinds.
+
+### Should it be a qualifier or an attribute?
+
+An attribute is a fact each instance holds: an order's *number*. A qualifier is the same value
+used to look an order up from the other end: one customer and one number pick one order. You can
+have both. The qualifier is not an attribute, so the card doesn't list it under the class.
+
+### Does Archforge check my constraints?
+
+No. It keeps the rule's text exactly as you typed it, and the elements it is about. It never reads
+the text for meaning, so it never tells you when the model or your data breaks the rule. It only
+refuses a rule with no text, and drops an element from a rule when you delete that element.
+
+### Why is my bound class's card empty?
+
+A class that binds a template gets its members from the template: Archforge doesn't copy them.
+*OrderRepository*'s card stays empty, and the `«bind»` line says where its members come from.
+
+### Why can't I put a stereotype on some elements?
+
+- **The stereotype is listed but disabled.** Its reason says why: *Persistence not applied* means
+  no package around the element applies the profile; *properties only*, or a similar reason, means
+  the stereotype extends another kind of element.
+- **There is no Stereotypes section at all.** The model has no stereotype yet, or the element is
+  an end of an n-ary association. Those ends have no **Stereotypes** section in **Properties** yet;
+  only an agent can put stereotypes on them.
 
 ### Can I undo all of this?
 
 Yes. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it.
+
+## When Archforge refuses a change
+
+Archforge refuses a change that would make the model wrong. Nothing changes, and it says why: at
+the top of the canvas when you draw, or in **Properties**, under the field or in the editor. These
+are the messages you are most likely to meet with the features of 0.13.0. The names in them are
+the ones from the step-by-step pages, and *Commerce platform* is the project's name from
+[[Getting started]]; yours shows your own names.
+
+| You tried to | Archforge says | What to do |
+|---|---|---|
+| Draw a generalization to a final class | *CardPayment is final: nothing may specialise it. Clear "No subclasses" in its Properties first.* | Draw it to another class, or clear **No subclasses (final)** on *CardPayment*. |
+| Tick **No subclasses (final)** on a class that already has more specific kinds | *Payment has 3 subclasses: CardPayment, BankTransfer and WalletPayment.* and *Remove those generalizations before making it final.* | Use **Select the 3 generalizations**, delete them from the model, then tick the box again. |
+| Pick a leaf member under **Redefines** | *amount is leaf: nothing may redefine it. Clear "No redefinition" on it first.* | Leave it, or clear **No redefinition (leaf)** on *Payment*'s *amount*. |
+| Tick **No redefinition (leaf)** on a member that is already replaced | *CardPayment::amount redefines it. Remove that redefinition first.* | Set that attribute's **Redefines** to **None**, then tick the box again. |
+| Apply a constraint with an empty **Expression** | *Type an expression. A constraint without one states no rule.* | Type the rule, or choose the cross to leave the editor. |
+| Apply a qualifier with no name | *Type a name: a qualifier without one picks nothing.* | Type a name in **Name**. |
+| Give an end two qualifiers with the same name | *This end already has a qualifier named number. Pick another name.* | Choose another name. Names are compared without case. |
+| Click an enumeration, a data type or a primitive type while drawing an n-ary association | *An n-ary association joins classes and interfaces* | Click a class or an interface. To use a value type, give a class an attribute of that type. |
+| Press Enter with only two ends of an n-ary association | *An n-ary association needs three ends or more: click another class* | Click a third class, then press Enter. For two classes, draw an ordinary association. |
+| Remove an end from an n-ary association with three ends | *Two ends would remain* | Choose **Keep 3 ends** to change nothing, or **Make it binary** for an ordinary association. |
+| Group generalizations to different classes in one set | *… A set groups generalizations of one class.* (the action stays disabled) | Select only the generalizations to one class. |
+| Move the end of a generalization that is in a set | *CardPayment → Payment is in method, which groups the specialisations of Payment. Remove it from the set before reconnecting it to Product.* | Take it out of the set under **Members**, then move it. |
+| Give two template parameters the same name | *Repository already has a template parameter named T. Pick another name.* | Choose another name. |
+| Remove a template parameter that a binding fills in | *OrderRepository binds Key -> Integer. Change or remove that binding first, then remove Key.* | Use **Show the binding**, change or remove it, then remove the parameter. |
+| Choose **Apply** on a new binding without an argument | *T needs an argument: pick a class. Key can keep its default.* | Pick an argument under **Substitutions**, then **Apply**. |
+| Draw a template binding to a class with no template parameters | *A binding ends at a template: a class, an interface or a data type with template parameters* | Give the class a template parameter first, or draw to a template. |
+| Bind the same template twice from one class | *This one binds that template already* | Select the existing binding and change its arguments. |
+| Bind a template of another kind, such as a class to an interface template | *A template is bound by a classifier of its own kind* | Bind a class to a class template, an interface to an interface template, a data type to a data type template. |
+| Pick an **Owner** that is greyed out | The reason at the right of the row, such as *itself*, *owns none*, or *class Priority already holds that name* | Pick a package, a class, an interface or an association class without a type of that name. |
+| Apply a stereotype that is greyed out in the list | The reason beside it, such as *Persistence not applied* | Apply the profile to the element's package first, under **Applied profiles**. |
+| Unapply a profile that elements use | *Persistence is in use in Commerce platform: «Entity» on Order. Remove those first.* | Use **Show the use**, remove the stereotype from those elements, then try again. Deleting a stereotype or a profile in use is refused the same way, naming its uses. |
+
+Every refused change leaves the model as it was, so there is nothing to undo.
 
 ## Want more?
 
@@ -208,4 +352,5 @@ Yes. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it.
   in the manual.
 - [What each line can join](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#what-each-line-can-join),
   as a table.
+- The step-by-step pages for 0.13.0: start from **[[What's new in 0.13.0|New-in-0.13.0]]**.
 - Back to **[[Grow your class model]]**, or to **[[Home]]**.

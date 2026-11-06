@@ -4,7 +4,7 @@ and your own primitive types, links that carry facts of their own, and more fact
 attribute.
 
 New to Archforge? Start with [[Getting started]] and [[Your first class diagram]], and come back
-here afterwards.
+here afterwards. What came next is in [[What's new in 0.13.0|New-in-0.13.0]].
 
 This page gives a short tour. Each part starts with an everyday example, then gives the UML name,
 and links to the matching section of the manual. To make each one yourself, follow
@@ -15,7 +15,7 @@ in an order.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, the interface Payable and the association class OrderLine above them, and Email, OrderStatus and Money below." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, the interface Payable and the association class OrderLine above them, Email, OrderStatus and Money below, and two rules about Order beside its card." width="100%">
 </picture>
 
 *The shop's class model at the end of Grow your class model.*
@@ -122,8 +122,8 @@ attribute's row:
 - **Default value**: the value it starts with.
 - **Read only**: the value can't change once it is set.
 - **Derived**: the value is worked out from other values, such as a total from its parts.
-- **Static**: the value belongs to the class as a whole, not to each instance. The card does not
-  mark this yet.
+- **Static**: the value belongs to the class as a whole, not to each instance. From version
+  0.13.0, the card underlines it.
 - **Ordered** and **Unique**: for an attribute that holds several values, whether they keep their
   order, and whether each value may appear only once.
 - **Subsets** and **Redefines**: for advanced models, how this attribute relates to another one.

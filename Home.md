@@ -9,8 +9,8 @@ Today a model can hold two aspects of a system:
 
 - **Its classes**, on UML class diagrams: classes with their attributes and operations, grouped
   in packages, and the relationships between them. A class diagram also holds interfaces,
-  enumerations, data types and primitive types. Class modelling is where Archforge's development
-  started.
+  enumerations, data types and primitive types, templates, rules, and your own stereotypes. Class
+  modelling is where Archforge's development started.
 - **Its databases**, on ER diagrams: tables with their columns and keys, and the relationships
   between them. A database is one part of a software system, so it lives in the same model.
 
@@ -37,9 +37,30 @@ the details of what you selected on the right.*
      relationship between them.
 3. **[[Grow your class model]]**: add an enumeration, a data type, a primitive type, an
    interface and an association class to your classes, step by step.
-4. **[[Working with an AI agent]]**: what an agent can do in your model, and how to hand it work.
+4. **Go further**, when your model needs it: the step-by-step pages for
+   [what is new in 0.13.0](#new-in-0130), below.
+5. **[[Working with an AI agent]]**: what an agent can do in your model, and how to hand it work.
 
 Most pages take a few minutes. The pages are also listed in the sidebar.
+
+## New in 0.13.0
+
+Class models can now say things more precisely: look an item up by a key, link three classes at
+once, group the kinds of a class, keep a type inside its class, write one class for many types,
+record rules, and add your team's own words.
+
+- **[[What's new in 0.13.0|New-in-0.13.0]]**: a short tour, with an everyday example of each.
+- Step by step, each on the shop from [[Grow your class model]]:
+  - **[[Associations that say more]]**: find an item by a key, and link three classes at once.
+  - **[[Group kinds and nest types]]**: group the kinds of a class, and keep a type inside its
+    class.
+  - **[[Static, final and leaf|Static-final-and-leaf]]**: members of the class as a whole, and two
+    restrictions.
+  - **[[Reuse a class with a template]]**: define a template, then bind it.
+  - **[[Record rules with constraints]]**: write rules into the model.
+  - **[[Your own modelling conventions]]**: define a profile and its stereotypes, then apply them.
+- Something refused? [When Archforge refuses a change](Glossary-and-common-questions#when-archforge-refuses-a-change)
+  explains the messages.
 
 ## New in 0.12.0
 
