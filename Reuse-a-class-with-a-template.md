@@ -129,8 +129,8 @@ draft and leaves the model as it was.
 
 - **To change an argument**, select the line and pick another one under **Substitutions**. Pick
   **Default (Integer)** to go back to a parameter's default.
-- **To remove the binding**, select the line and press ⇧⌫ (Shift Delete). Archforge asks first:
-  choose **Delete**.
+- **To remove the binding**, select the line and press Delete (⌫). It goes at once, and the message
+  at the foot of the canvas says *Template binding removed* and offers **Undo**.
 - **What is refused**: a binding between different kinds (a class binds a class template, an
   interface an interface template, a data type a data type template), a second binding of the same
   template, and deleting a class that a binding uses as an argument, such as *Order*.
