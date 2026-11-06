@@ -60,17 +60,19 @@ You use four places on this page.
 - **Models** is the list on the left. It shows everything in your model as a tree, whether or
   not a diagram shows it.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the classifier tool's kinds menu (snapshot screen
-workspace-guide-classifier-kinds). It is not a release asset yet, so no image is shown here.
-Alt text: The classifier tool's kinds menu open at the bottom of a class diagram: Class ticked,
-then Interface, Enumeration, Data type and Primitive type.
-Caption: The classifier tool's kinds menu. The tick marks the kind the tool places now. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-classifier-kinds-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-classifier-kinds-light.png" alt="The classifier tool's kinds menu open at the bottom of a class diagram: Class ticked, then Interface, Enumeration, Data type and Primitive type." width="100%">
+</picture>
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the Relationship tool's menu (snapshot screen
-workspace-guide-relate-kinds). It is not a release asset yet, so no image is shown here.
-Alt text: The Relationship tool's menu open over Customer and Order: Association highlighted, the
-other kinds of line under it, and Interface realization and Association class below a divider.
-Caption: The Relationship tool's menu. The two new kinds of line are at the bottom. -->
+*The classifier tool's kinds menu. The tick marks the kind the tool places now.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-relate-kinds-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-relate-kinds-light.png" alt="The Relationship tool's menu open over Customer and Order: Association highlighted, the other kinds of line under it, and Interface realization and Association class below a divider." width="100%">
+</picture>
+
+*The Relationship tool's menu. The two new kinds of line are at the bottom.*
 
 After it places a card or draws a line, the bar goes back to **Select**. The tool remembers its
 kind, though: choose it again to place another card of the same kind. (When you start Archforge
@@ -106,11 +108,12 @@ its **Literals** section in **Properties**.
 The **+** at the right of the compartment, and the **Add literal** button at the card's bottom
 right, do the same as ⌘↩. (On a class, that button is **Add attribute**.)
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the literals on the card and in Properties
-(snapshot screen workspace-guide-literals). It is not a release asset yet, so no image is shown here.
-Alt text: OrderStatus selected below Order, with Placed, Paid and Shipped on its card and a draft
-row with Cancelled typed at its end; Properties lists its literals, each with a pencil.
-Caption: Literals go inside their enumeration: on its card, and in its Literals section. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-literals-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-literals-light.png" alt="OrderStatus selected below Order, with Placed, Paid and Shipped on its card and a draft row with Cancelled typed at its end; Properties lists its literals, each with a pencil." width="100%">
+</picture>
+
+*Literals go inside their enumeration: on its card, and in its Literals section.*
 
 **Properties** now lists the four under **Literals · 4**.
 
@@ -145,11 +148,12 @@ two orders. A value with parts, which you can't tell apart from an equal one, is
 The card says `«dataType»` above its name. Like a class, it has a compartment for attributes and
 one for operations.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the data type Money (snapshot screen
-workspace-guide-data-type). It is not a release asset yet, so no image is shown here.
-Alt text: The data type Money selected, its attributes amount and currency on its card and in
-Properties, with Order's total of type Money and OrderStatus beside it.
-Caption: Money is a data type: a value with parts, but no identity of its own. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-data-type-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-data-type-light.png" alt="The data type Money selected, its attributes amount and currency on its card and in Properties, with Order's total of type Money and OrderStatus beside it." width="100%">
+</picture>
+
+*Money is a data type: a value with parts, but no identity of its own.*
 
 ## 5. A customer's email: a primitive type
 
@@ -165,11 +169,12 @@ what kind of text it holds.
 The card says `«primitive»` above its name and has nothing under it. A primitive type has no
 attributes and no operations, so it shows no **+** when selected.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the primitive type Email (snapshot screen
-workspace-guide-primitive-type). It is not a release asset yet, so no image is shown here.
-Alt text: The primitive type Email selected below Customer, its card showing only its name;
-Customer's email has the type Email.
-Caption: Email is your own primitive type. Its card holds only its name. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-primitive-type-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-primitive-type-light.png" alt="The primitive type Email selected below Customer, its card showing only its name; Customer's email has the type Email." width="100%">
+</picture>
+
+*Email is your own primitive type. Its card holds only its name.*
 
 ## 6. A promise to be paid: an interface
 
@@ -198,11 +203,12 @@ A dashed line now joins them, with a hollow triangle at *Payable*. While the lin
 small square at its end covers the triangle. Click on empty canvas to see it. **Properties** shows the
 line's **Implementing class**, *Order*, and its **Realized interface**, *Payable*.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: Order realizing Payable (snapshot screen
-workspace-guide-realization). It is not a release asset yet, so no image is shown here.
-Alt text: A dashed line from Order up to the interface Payable, selected; Properties shows the
-implementing class Order and the realized interface Payable.
-Caption: An interface realization: Order keeps the promise that Payable makes. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-realization-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-realization-light.png" alt="A dashed line from Order up to the interface Payable, selected; Properties shows the implementing class Order and the realized interface Payable." width="100%">
+</picture>
+
+*An interface realization: Order keeps the promise that Payable makes.*
 
 ## 8. The products in an order: an association class
 
@@ -234,12 +240,12 @@ The line, the card and the dashed tie between them are one element. So **Propert
 
 `*` means "any number, including none".
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the association class OrderLine (snapshot screen
-workspace-guide-association-class). It is not a release asset yet, so no image is shown here.
-Alt text: OrderLine selected: its card with quantity : Integer above the line between Order and
-Product, tied to the line's middle by a dashed line; Properties shows its name, its classes and
-its ends.
-Caption: OrderLine is one element: the line, its card, and the dashed tie between them. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-association-class-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-association-class-light.png" alt="OrderLine selected: its card with quantity : Integer above the line between Order and Product, tied to the line's middle by a dashed line; Properties shows its name, its classes and its ends." width="100%">
+</picture>
+
+*OrderLine is one element: the line, its card, and the dashed tie between them.*
 
 The card says *ASSOCIATION CLASS* above its name, in capitals, as a class card says *CLASS*.
 Click the line or the card to select it. Read it as: an order holds any number of
@@ -262,11 +268,12 @@ An order's number never changes once it is given: it is *read only*. A new order
 
 *Order*'s card now reads `+ number : Integer {readOnly}` and `+ status : OrderStatus = Placed`.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the attribute editor on status (snapshot screen
-workspace-guide-modifiers). It is not a release asset yet, so no image is shown here.
-Alt text: Order selected, its card reading number : Integer {readOnly} and status : OrderStatus =
-Placed; Properties shows the attribute editor for status, with Default value set to Placed.
-Caption: The attribute editor in Properties holds the property modifiers. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-modifiers-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-modifiers-light.png" alt="Order selected, its card reading number : Integer {readOnly} and status : OrderStatus = Placed; Properties shows the attribute editor for status, with Default value set to Placed." width="100%">
+</picture>
+
+*The attribute editor in Properties holds the property modifiers.*
 
 The editor holds more modifiers. For example, **Derived** means the value is worked out from
 other values, and **Ordered** means a list of values keeps its order. To leave the editor without
@@ -287,11 +294,12 @@ Press ⌘S (Ctrl S). The status bar at the bottom says **Saved**.
 
 ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the finished diagram (snapshot screen
-workspace-guide-result). It is not a release asset yet, so no image is shown here.
-Alt text: The finished Commerce class diagram: Customer, Order and Product in a row, Payable and
-OrderLine above them, and Email, OrderStatus and Money below, with every element listed in Models.
-Caption: The shop's class model, finished. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, Payable and OrderLine above them, and Email, OrderStatus and Money below, with every element listed in Models." width="100%">
+</picture>
+
+*The shop's class model, finished.*
 
 ## Next
 

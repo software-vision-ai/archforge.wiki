@@ -24,7 +24,10 @@ Every picture in this guide is loaded from the latest release:
 https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-<name>-<light|dark>.png
 ```
 
-`<name>` is `home`, `er-diagram`, `class-diagram` or `generate`. Each page shows the light picture,
+`<name>` is `home`, `er-diagram`, `class-diagram` or `generate`, or one of the guide screens used
+by [[Grow your class model]] and [[New in 0.12.0]]: `guide-classifier-kinds`, `guide-relate-kinds`,
+`guide-literals`, `guide-data-type`, `guide-primitive-type`, `guide-realization`,
+`guide-association-class`, `guide-modifiers` and `guide-result`. Each page shows the light picture,
 or the dark one when the reader's system is set to dark, as the README does.
 
 The release workflow renders these pictures from the release's own commit
@@ -34,7 +37,8 @@ nothing is committed to this wiki. `docs/releasing.md`, under *Screenshots*, say
 and how to attach them to a release that lacks them.
 
 To show a different screen, change `GALLERY` in `xtask/src/screens.rs` and the README's gallery
-first (a test keeps the two in step). Then use the new name here.
+first (a test keeps the two in step). For a guide screen, add it to `WIKI_GALLERY` in the same
+file instead; the README shows none of those. Then use the new name here.
 
 ## When a feature changes
 

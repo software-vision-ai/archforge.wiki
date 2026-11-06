@@ -13,11 +13,12 @@ and links to the matching section of the manual. To make each one yourself, foll
 All the examples come from one small shop: customers, the orders they place, and the products
 in an order.
 
-<!-- PICTURE TO ADD, not published yet. Wanted: the finished example diagram (snapshot screen
-workspace-guide-result). It is not a release asset yet, so no image is shown here.
-Alt text: The finished Commerce class diagram: Customer, Order and Product in a row, the interface
-Payable and the association class OrderLine above them, and Email, OrderStatus and Money below.
-Caption: The shop's class model at the end of Grow your class model. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-result-light.png" alt="The finished Commerce class diagram: Customer, Order and Product in a row, the interface Payable and the association class OrderLine above them, and Email, OrderStatus and Money below." width="100%">
+</picture>
+
+*The shop's class model at the end of Grow your class model.*
 
 ## One tool for every kind of card
 
