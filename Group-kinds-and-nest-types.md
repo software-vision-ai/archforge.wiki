@@ -107,7 +107,8 @@ package, is *nested* in that class. UML calls it a *nested classifier*.
   <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-nested-light.png" alt="OrderStatus selected below Order, joined to it by a line ending in a circled plus at Order; Models lists OrderStatus under Order with nested after its name; Properties shows Owner Order." width="100%">
 </picture>
 
-*The line ending in ⊕ at Order says that Order owns OrderStatus.*
+*The line ending in ⊕ at Order says that Order owns OrderStatus. (The rules beside Order come
+from [[Record rules with constraints]].)*
 
 **Models** now lists *OrderStatus* under *Order*, with a muted *nested* after its name. On the
 diagram, a line ending in ⊕ at *Order* shows who owns it. Archforge draws that line while both

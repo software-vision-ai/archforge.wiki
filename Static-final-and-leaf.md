@@ -37,7 +37,8 @@ order. UML calls such a member *static*.
   <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-static-light.png" alt="Order selected; its operation nextNumber() : Integer is underlined on its card, and the operation editor in Properties has Static ticked." width="100%">
 </picture>
 
-*An underlined row is a static member: it belongs to Order itself, not to each order.*
+*An underlined row is a static member: it belongs to Order itself, not to each order. (The braces
+under Order come from [[Record rules with constraints]].)*
 
 The row `+ nextNumber() : Integer` is now underlined, on every card that shows *Order*, and in
 **Properties**. An attribute works the same way: tick **Static** in its editor for a value that all

@@ -75,7 +75,8 @@ made one way only. The opposite is **Overlapping**: one instance may be several 
 another, as a card payment is a kind of payment.
 
 **Generalization set.** A group of generalizations to one class, which says whether they cover
-every case (**Complete**) and whether they may overlap (**Disjoint**). Drawn as a dashed line
+every case (**Complete** or **Incomplete**) and whether they may overlap (**Disjoint** or
+**Overlapping**). Drawn as a dashed line
 across them, with a label such as `method {complete, disjoint}`. See
 [[Group kinds and nest types]].
 
@@ -119,8 +120,8 @@ with a leg to each. *recommends* joins *Customer*, *Product* and *Catalog*. See
 
 **Ordered.** For something that holds several values: the values keep their order, as in a list.
 
-**Owner.** What holds an element. A classifier's **Owner**, in its **Properties**, is a package or
-a class. Pick a class there to nest it.
+**Owner.** What holds an element. A classifier's **Owner**, in its **Properties**, is a package, a
+class, an interface or an association class. Pick a class there to nest the type in it.
 
 **Package.** A group of elements, like a folder. Every class model has one *root package*, named
 after your project, that holds everything you don't put in a package of your own.
@@ -321,7 +322,7 @@ the ones from the step-by-step pages, and *Commerce platform* is the project's n
 | You tried to | Archforge says | What to do |
 |---|---|---|
 | Draw a generalization to a final class | *CardPayment is final: nothing may specialise it. Clear "No subclasses" in its Properties first.* | Draw it to another class, or clear **No subclasses (final)** on *CardPayment*. |
-| Tick **No subclasses (final)** on a class that already has more specific kinds | *Payment has 3 subclasses: CardPayment, BankTransfer and WalletPayment.* and *Remove those generalizations before making it final.* | Use **Select the 3 generalizations**, delete them from the model, then tick the box again. |
+| Tick **No subclasses (final)** on a class that already has more specific kinds | *Payment has 3 subclasses: CardPayment, BankTransfer and WalletPayment. Remove those generalizations before making it final.* | Use **Select the 3 generalizations**, delete them from the model, then tick the box again. |
 | Pick a leaf member under **Redefines** | *amount is leaf: nothing may redefine it. Clear "No redefinition" on it first.* | Leave it, or clear **No redefinition (leaf)** on *Payment*'s *amount*. |
 | Tick **No redefinition (leaf)** on a member that is already replaced | *CardPayment::amount redefines it. Remove that redefinition first.* | Set that attribute's **Redefines** to **None**, then tick the box again. |
 | Apply a constraint with an empty **Expression** | *Type an expression. A constraint without one states no rule.* | Type the rule, or choose the cross to leave the editor. |
@@ -331,9 +332,9 @@ the ones from the step-by-step pages, and *Commerce platform* is the project's n
 | Press Enter with only two ends of an n-ary association | *An n-ary association needs three ends or more: click another class* | Click a third class, then press Enter. For two classes, draw an ordinary association. |
 | Remove an end from an n-ary association with three ends | *Two ends would remain* | Choose **Keep 3 ends** to change nothing, or **Make it binary** for an ordinary association. |
 | Group generalizations to different classes in one set | *… A set groups generalizations of one class.* (the action stays disabled) | Select only the generalizations to one class. |
-| Move the end of a generalization that is in a set | *CardPayment → Payment is in method, which groups the specialisations of Payment. Remove it from the set before reconnecting it to Product.* | Take it out of the set under **Members**, then move it. |
+| Move the end of a generalization that is in a set | *CardPayment → Payment is in method, which groups the specialisations of Payment. Remove it from the set before reconnecting it to WalletPayment.* | Take it out of the set under **Members**, then move it. |
 | Give two template parameters the same name | *Repository already has a template parameter named T. Pick another name.* | Choose another name. |
-| Remove a template parameter that a binding fills in | *OrderRepository binds Key -> Integer. Change or remove that binding first, then remove Key.* | Use **Show the binding**, change or remove it, then remove the parameter. |
+| Remove a template parameter that a binding fills in | *OrderRepository binds T -> Order. Change or remove that binding first, then remove T.* | Use **Show the binding**, change or remove it, then remove the parameter. |
 | Choose **Apply** on a new binding without an argument | *T needs an argument: pick a class. Key can keep its default.* | Pick an argument under **Substitutions**, then **Apply**. |
 | Draw a template binding to a class with no template parameters | *A binding ends at a template: a class, an interface or a data type with template parameters* | Give the class a template parameter first, or draw to a template. |
 | Bind the same template twice from one class | *This one binds that template already* | Select the existing binding and change its arguments. |

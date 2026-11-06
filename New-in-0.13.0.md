@@ -15,7 +15,7 @@ those pages, then gives the UML name, and links to a step-by-step page. New word
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-light.png" alt="Order selected on the Commerce diagram, its card reading «Entity» above its name and a compartment «Entity» table = orders at its foot; Properties shows its stereotype and its value." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-light.png" alt="Order selected on the Commerce diagram, its card reading «Entity» above its name and a compartment «Entity» table = &quot;orders&quot; at its foot; Properties shows its stereotype and its value." width="100%">
 </picture>
 
 *The shop's Order, marked with the team's own word «Entity», and the table it is stored in.*

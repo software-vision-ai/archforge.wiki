@@ -38,7 +38,8 @@ as *Class* or *Operation*.
 1. Select *Entity*.
 2. In **Properties**, choose **+** beside **Extends · 0**. A menu lists the kinds of element.
 3. Choose **Class**. **Models** now says *extends Class*.
-4. Choose **+** beside **Properties · 0**. An editor opens, as for an attribute.
+4. Choose **+** beside **Properties · 0**: a section inside the panel, for the values the
+   stereotype carries. An editor opens, as for an attribute.
 5. In **Name**, type *table*.
 6. In **Type**, choose *String*.
 7. Choose the check at the editor's foot.
@@ -103,11 +104,11 @@ Everything in that package, and in the packages inside it, may now use the profi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-light.png" alt="Order selected on the Commerce diagram, its card reading «Entity» above its name and a compartment «Entity» table = orders at its foot; Properties shows Stereotypes · 1 with «Entity» and table set to orders, and Show stereotype values on this diagram ticked." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-stereotype-light.png" alt="Order selected on the Commerce diagram, its card reading «Entity» above its name and a compartment «Entity» table = &quot;orders&quot; at its foot; Properties shows Stereotypes · 1 with «Entity» and table set to orders, and Show stereotype values on this diagram ticked." width="100%">
 </picture>
 
 *«Entity» takes the place of CLASS above the name. The last compartment lists the values, on this
-diagram.*
+diagram. (The braces under Order come from [[Record rules with constraints]].)*
 
 *Order*'s card now says *«Entity»* above its name, where it said *CLASS*, and a compartment at its
 foot reads `table = "orders"`. **Models** shows *«Entity»* after *Order*. Each diagram chooses for

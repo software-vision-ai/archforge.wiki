@@ -62,7 +62,8 @@ a constraint is part of the model.
   the same step, and a message says what the rule is about now. A rule left naming nothing is
   deleted with it. ⌘Z (Ctrl Z) brings both back.
 - **It never checks the rule itself.** It doesn't read the expression, and it doesn't test the
-  model or your data against it. The editor says so too: *Stored as written.*
+  model or your data against it. The editor says so too: *Stored as written. Archforge keeps the
+  text and its references but does not evaluate it: nothing is checked against the model.*
 
 ## Change a rule later
 

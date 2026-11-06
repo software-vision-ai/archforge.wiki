@@ -40,7 +40,7 @@ orders, so it goes on the end at *Customer*.
 </picture>
 
 *The box against Customer holds the qualifier. Read the line as: one customer and one number pick
-0..1 orders.*
+0..1 orders. (The rules beside Order come from [[Record rules with constraints]].)*
 
 A small box reading `number : Integer` now sits against *Customer*'s card, where the line starts.
 The `0..1` at *Order* counts the orders for one number, not all of a customer's orders. Choose the
@@ -78,7 +78,7 @@ You draw it on a new diagram, so the legs have room.
 6. Drag *Product*'s row onto the canvas, towards the top right.
 7. Choose the classifier tool. Its tooltip says **Class**.
 8. Click on the canvas below the two cards.
-9. Type *Catalog* and press Enter.
+9. Type *Catalog* and press Enter. (The class keeps this short name, as in the picture.)
 
 **Draw the association**
 

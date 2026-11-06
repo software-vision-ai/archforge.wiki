@@ -40,7 +40,8 @@ You define a template once. To use it, see [2. Bind it](#2-bind-it).
 4. Choose **+** again, and type *Key* in **Name**.
 5. Open **Kind** and choose **Data type**.
 6. Open **Default** and choose *Integer*. The line under the fields says what this asks of a
-   binding: *Arguments for Key must be data types. Bindings that leave it out use Integer.*
+   binding: *Arguments for Key must be data types. Bindings that leave it out use Integer.
+   Renaming or reordering keeps every binding.*
 7. Choose the check.
 
 **Use the blanks in its members**
@@ -49,7 +50,7 @@ You define a template once. To use it, see [2. Bind it](#2-bind-it).
 2. Type *items*, press Tab, type *T*, and press Enter.
 3. Press Escape.
 4. In **Properties**, under **Attributes**, choose the pencil on *items*.
-5. Open **Multiplicity** and choose `*`: a repository holds many items.
+5. In **Multiplicity**, type `*`: a repository holds many items.
 6. Choose the check.
 7. Press ⇧⌘↩ (Ctrl Shift Enter).
 8. Type *find*, press Tab, type *T*, and press Enter.
@@ -118,8 +119,8 @@ This part uses the template from [1. Define the template](#1-define-the-template
 
 *«bind» and the substitutions: OrderRepository is Repository with T as Order and Key as Integer.*
 
-A dashed line with an open arrowhead at *Repository* reads `«bind» <T -> Order, Key -> Integer>`
-(the arrows may show as →). **Models** writes *binds Repository* after *OrderRepository*. Its card
+A dashed line with an open arrowhead at *Repository* reads `«bind» <T -> Order, Key -> Integer>`.
+**Models** writes *binds Repository* after *OrderRepository*. Its card
 stays empty: its members come from the template, and Archforge doesn't copy them.
 
 If you choose **Apply** before you pick *T*, nothing is added. The draft stays open and says
@@ -128,7 +129,8 @@ draft and leaves the model as it was.
 
 - **To change an argument**, select the line and pick another one under **Substitutions**. Pick
   **Default (Integer)** to go back to a parameter's default.
-- **To remove the binding**, select the line and press ⇧⌫ (Shift Delete).
+- **To remove the binding**, select the line and press ⇧⌫ (Shift Delete). Archforge asks first:
+  choose **Delete**.
 - **What is refused**: a binding between different kinds (a class binds a class template, an
   interface an interface template, a data type a data type template), a second binding of the same
   template, and deleting a class that a binding uses as an argument, such as *Order*.
