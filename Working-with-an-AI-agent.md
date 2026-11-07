@@ -1,18 +1,22 @@
-Archforge has no chat of its own. Instead, it lets the AI agent you already use, such as a coding
-assistant, work on the model you have open, while you watch.
+An AI agent can work on the model you have open, while you watch. You can ask Claude or Codex in
+Archforge's own Chat panel: see **[[Set up Chat]]** and **[[Chat with an agent]]**. Or you can
+connect the agent you already use, such as a coding assistant, from outside Archforge. This page
+is about that, and about handing an agent work with Generate.
 
 ## How you and an agent share a model
 
 - **Archforge holds the model.** It draws the diagrams, checks every change, keeps the history,
   and saves. It doesn't write code or text itself.
-- **The agent does the writing.** It runs outside Archforge, in the tool you already use. It
-  reads your model and makes the changes you ask for, or writes something from the model, such as
-  the SQL that creates your database.
+- **The agent does the writing.** It runs in Chat, or outside Archforge, in the tool you already
+  use. It reads your model and makes the changes you ask for, or writes something from the model,
+  such as the SQL that creates your database.
 - **Every change shows at once.** The agent changes the model with the same commands you use, so
   Archforge checks its changes as it checks yours. You see each one on screen as it happens, and
   ⌘Z (Ctrl Z) takes back any of them.
-- **You decide when an agent may connect.** An agent can reach Archforge only when you start
-  Archforge with agent access turned on, and only from your own computer.
+- **You decide when an agent may connect.** An agent outside Archforge can reach it only when you
+  start Archforge with agent access turned on, and only from your own computer. Chat reads your
+  model only after you turn on **Let Chat use the model**, and changes it only where you allow
+  changes.
 
 Once an agent is connected, ask it in your own words, for example: *"Add a table Invoice to the
 Shop schema, with an id key and a link to Order."* The table appears on your diagram as the agent
@@ -58,5 +62,6 @@ example to try.
 
 ## Next
 
-Back to [[Home]], or make a model for the agent to work on:
+Ask Claude or Codex in Archforge: **[[Chat with an agent]]**. Back to [[Home]], or make a model for
+the agent to work on:
 **[[Your first ER diagram]]** or **[[Your first class diagram]]**.

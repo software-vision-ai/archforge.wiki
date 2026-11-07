@@ -1,9 +1,11 @@
 Version 0.13.0 lets a class model say things more precisely. You can look an item up by a key,
 link three classes at once, group the kinds of a class, keep a type inside its class, write one
-class for many types, record rules, and add your team's own words to the model.
+class for many types, record rules, and add your team's own words to the model. And you can ask
+Claude or Codex about your model in Archforge's new Chat panel.
 
 Archforge is a software modelling tool: one model describes a software system, and class diagrams
-are one aspect of it, its databases another. Everything on this page is about the class side.
+are one aspect of it, its databases another. Apart from Chat, everything on this page is about the
+class side.
 
 New to Archforge? Start with [[Getting started]], [[Your first class diagram]] and
 [[Grow your class model]], and come back here afterwards. What came in 0.12.0 is in
@@ -93,6 +95,16 @@ You make them from **New ▸** when you right-click a package in **Models**, app
 package, and then put stereotypes on its elements. Step by step:
 [[Your own modelling conventions]].
 
+## Chat with Claude or Codex
+
+On macOS and Linux, the Chat panel lets you ask Claude or Codex about the model you have open:
+*"Which classes have no description yet?"* The agent reads the model to answer, and each thing it
+reads shows as a row. Allow changes for a conversation, and it can change the model too; one step
+undoes everything a question changed. Conversations are kept in the project.
+
+Chat runs the agent's program on your computer, with your own API key or ChatGPT sign-in. Step by
+step: **[[Set up Chat]]**, then **[[Chat with an agent]]**.
+
 ## Smaller changes
 
 - The **Relationship** tool's menu has a third group, below a divider: **N-ary association** and
@@ -131,4 +143,5 @@ lists the common messages, and what to do about each.
   **[[Group kinds and nest types]]**, **[[Static, final and leaf|Static-final-and-leaf]]**,
   **[[Reuse a class with a template]]**, **[[Record rules with constraints]]** and
   **[[Your own modelling conventions]]**.
+- Ask an agent about your model: **[[Set up Chat]]** and **[[Chat with an agent]]**.
 - Look up a word: **[[Glossary and common questions]]**.

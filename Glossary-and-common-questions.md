@@ -1,5 +1,6 @@
 This page explains the words you meet on a class diagram, in plain language, and answers the
-questions people new to UML often ask. The examples come from the shop in
+questions people new to UML often ask. The words of Chat are in
+[Chat and agents](#chat-and-agents). The examples come from the shop in
 [[Your first class diagram]] and [[Grow your class model]], and from the pages on what is
 [[new in 0.13.0|New-in-0.13.0]]. When Archforge refuses a change, see
 [When Archforge refuses a change](#when-archforge-refuses-a-change) at the end.
@@ -183,6 +184,38 @@ unless you turn it off.
 **Visibility.** Who may use a member. The `+` before a member on a card means *public*: other
 classes may use it.
 
+### Chat and agents
+
+**Agent.** An AI assistant that works on your open model: Claude or Codex in the Chat panel, or one
+you connect from outside Archforge. See [[Chat with an agent]].
+
+**Agent access.** The way an agent reaches your model. Chat gets it only while a conversation runs
+and **Let Chat use the model** is on; the status bar then says *Chat is using the model*.
+
+**Allow changes to the model.** The switch under Chat's box. Off, the agent can only read your
+model; on, it may change it too. It is off for every conversation you start or reopen.
+
+**API key.** A secret code from the agent's company that lets Chat use your account there, which
+pays for what you ask. Archforge keeps it in your system's secure store.
+
+**Conversation.** One chat with an agent: your questions, its replies, and what it read and
+changed. Conversations are kept in the project.
+
+**Provider.** The company that runs an agent's AI: Anthropic for Claude, OpenAI for Codex. What you
+ask, and what the agent reads in your model, is sent there.
+
+**Secure store.** Where your system keeps passwords and keys: the macOS Keychain, or the Secret
+Service (such as GNOME Keyring or KWallet) on Linux.
+
+**Sign in with ChatGPT.** A way to use Codex with your ChatGPT plan instead of an API key. The codex
+program keeps the sign-in itself.
+
+**Test message.** One short message, sent from **Settings ▸ AI Agents** with **Send test message**,
+to check that an agent answers. It uses a little of your plan or credit.
+
+**Turn.** One question in a conversation and everything it caused. Everything a turn changed is one
+step you can undo, as long as nothing else changed the model meanwhile.
+
 ## Common questions
 
 ### What is the difference between an interface and a class?
@@ -309,7 +342,22 @@ A class that binds a template gets its members from the template: Archforge does
 
 ### Can I undo all of this?
 
-Yes. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it.
+Yes. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it. That includes what Chat
+changed: everything one question changed is one step, as long as nothing else changed the model
+while the agent answered.
+
+### What does Chat send, and to whom?
+
+Your question, the chips above the box, the conversation so far, and everything the agent reads in
+your model go to the agent's provider, Anthropic or OpenAI. Your files, your other projects and your
+other conversations don't. A question that holds one of your saved API keys isn't sent at all. The
+manual lists it exactly:
+[What is sent to the provider](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/07-agents.md#what-is-sent-to-the-provider).
+
+### Can I use my Claude subscription in Chat?
+
+No. Chat uses Claude with an API key from your Anthropic account only. Codex works with your
+ChatGPT plan or with an OpenAI API key. See [[Set up Chat]].
 
 ## When Archforge refuses a change
 

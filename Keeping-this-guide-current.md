@@ -6,7 +6,8 @@ refresh them when a feature changes.
 - **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
   each kind, growing the class model, a glossary, and working with an agent. A *What's new* page
   tours each release's new features, and short step-by-step pages, organised by what the reader
-  wants to do, take them further. It leaves details to the manual, and links to its sections.
+  wants to do, take them further. Two pages set up and use Chat. It leaves details to the manual,
+  and links to its sections.
 - **One description of Archforge** is used everywhere: a software modelling tool, where class
   modelling is the first area and a system's databases are one more aspect of it. Say what exists
   today apart from what is planned; the manual's
@@ -34,9 +35,11 @@ https://github.com/software-vision-ai/archforge/releases/latest/download/screens
 - used by the 0.13.0 pages, [[What's new in 0.13.0|New-in-0.13.0]] and the step-by-step pages it
   links to: `guide-constraints`, `guide-static`, `guide-qualifier`, `guide-nary`,
   `guide-generalization-set`, `guide-final-leaf`, `guide-nested`, `guide-template`,
-  `guide-template-binding`, `guide-profile` and `guide-stereotype`.
+  `guide-template-binding`, `guide-profile` and `guide-stereotype`;
+- used by [[Set up Chat]] and [[Chat with an agent]]: `guide-ai-agents`,
+  `guide-ai-agents-install`, `guide-chat` and `guide-chat-changes`.
 
-The guide screens build up one example, the *Commerce* model of the manual's chapter
+The class-model guide screens build up one example, the *Commerce* model of the manual's chapter
 [A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md),
 so `guide-result` shows that chapter's finished model, its rules included. Each page shows the
 light picture, or the dark one when the reader's system is set to dark, as the README does.

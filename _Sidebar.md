@@ -5,6 +5,8 @@
 - [[Your first class diagram]]
 - [[Grow your class model]]
 - [[Your first ER diagram]]
+- [[Set up Chat]]
+- [[Chat with an agent]]
 - [[Working with an AI agent]]
 - [[Glossary and common questions]]
 

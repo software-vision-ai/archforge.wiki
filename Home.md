@@ -39,11 +39,21 @@ the details of what you selected on the right.*
    interface and an association class to your classes, step by step.
 4. **Go further**, when your model needs it: the step-by-step pages for
    [what is new in 0.13.0](#new-in-0130), below.
-5. **[[Working with an AI agent]]**: what an agent can do in your model, and how to hand it work.
+5. **Work with an AI agent**:
+   - **[[Set up Chat]]**: install Claude or Codex, add your key or sign in, and let Chat use the
+     model.
+   - **[[Chat with an agent]]**: ask about your model, let the agent change it, and undo what it
+     did.
+   - **[[Working with an AI agent]]**: connect an agent of your own, and hand it work with
+     Generate.
 
 Most pages take a few minutes. The pages are also listed in the sidebar.
 
 ## New in 0.13.0
+
+**Chat**: ask Claude or Codex about your model in Archforge's Chat panel, on macOS and Linux. With
+your permission it changes the model, and one step undoes what a question changed. Start with
+**[[Set up Chat]]**, then **[[Chat with an agent]]**.
 
 Class models can now say things more precisely: look an item up by a key, link three classes at
 once, group the kinds of a class, keep a type inside its class, write one class for many types,
@@ -75,8 +85,8 @@ association classes, and more facts about each attribute.
 ## Want more detail?
 
 The [user manual](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/README.md)
-covers every screen and option: the workspace, packages, the database details, skills and agent
-access.
+covers every screen and option: the workspace, packages, the database details, skills, Chat and
+agent access.
 This guide links to its chapters where they go further.
 
 Something doesn't work, or doesn't look like the pictures? See
