@@ -193,7 +193,8 @@ you connect from outside Archforge. See [[Chat with an agent]].
 and **Let Chat use the model** is on; the status bar then says *Chat is using the model*.
 
 **Allow changes to the model.** The switch under Chat's box. Off, the agent can only read your
-model; on, it may change it too. It is off for every conversation you start or reopen.
+model; on, it may change it too. It is off for every conversation you start or open again from
+the list, except the one already shown, which keeps it as it is.
 
 **API key.** A secret code from the agent's company that lets Chat use your account there, which
 pays for what you ask. Archforge keeps it in your system's secure store.

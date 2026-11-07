@@ -64,7 +64,8 @@ The agent's changes are changes to your model like your own: save them with ⌘S
 **Don't save** drops them.
 
 Turn **Allow changes to the model** off when you only want answers. It is off again whenever you
-reopen a conversation.
+open another conversation from **Conversations**; choosing the one already shown keeps it as it
+is.
 
 ## 5. Come back to a conversation
 
