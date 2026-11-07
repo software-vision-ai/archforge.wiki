@@ -93,6 +93,8 @@ The manual lists exactly what is sent:
 A card in the conversation says what happened and what to do:
 
 - *Connection lost*: check your network, then choose **Send again**.
+- *Not sent*: **Let Chat use the model** was turned off before your question went. Turn it on in
+  Settings, then send it again.
 - *Rate limited*: your plan or account has reached a limit. Wait a while, then choose **Send
   again**.
 - *Key refused*, *No key saved*, *Sign-in expired* or *Program not found*: choose **Open

@@ -97,8 +97,10 @@ works: the codex program then keeps the sign-in in its own files, readable by yo
 
 *Both agents set up, and Let Chat use the model on.*
 
-This switch lets Chat read the model of the project you have open. A new conversation starts only
-while it's on. Chat still can't change anything until you allow it in a conversation. While a
+This switch lets Chat read the model of the project you have open. While it's off, no conversation
+sends anything: turning it off stops a reply under way, and the panel then says *Let Chat use the
+model is off, so nothing is sent*. Chat still can't change anything until you allow it in a
+conversation. While a
 conversation uses the model, the status bar at the bottom right says *Chat is using the model*;
 otherwise it says *Agent access off*.
 
