@@ -2,6 +2,10 @@ On this page you ask Claude or Codex about your model in Archforge's Chat panel,
 a change and take that change back. You need Chat set up first: **[[Set up Chat]]**. Any project
 with a class diagram works; the examples use the shop from **[[Your first class diagram]]**.
 
+A project made with Archforge 0.12 or earlier moves to a newer format with its first question,
+and 0.12 can't open it after that. If someone still uses 0.12 on it, copy the project's
+`.archforge` folder first.
+
 ## 1. Open the Chat panel
 
 1. Open your project and its *Commerce* diagram.
