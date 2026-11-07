@@ -105,6 +105,10 @@ A card in the conversation says what happened and what to do:
 - *Key refused*, *No key saved*, *Sign-in expired* or *Program not found*: choose **Open
   Settings**, fix it there, then ask again.
 
+When the agent's company doesn't answer, the reply says so in an amber line, *No answer from
+Claude's provider yet. Trying again…*, while the agent tries again for a while. If it gives up, one
+of the cards above shows.
+
 **Stop**, the square in place of the send arrow, ends a reply at once; what was written so far
 stays.
 
