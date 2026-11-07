@@ -65,9 +65,10 @@ Every question you ask goes to the agent's company, and your account there pays 
 2. Choose **Sign in…**. Your browser opens.
 3. Sign in there. The card then says *Signed in as*, with your email and plan.
 
-If signing in through the browser can't finish on this computer, choose **No browser on this
-computer? Sign in with a device code.** instead of step 2. Then choose **Open sign-in page** and
-enter the code the card shows.
+No browser on this computer? Choose **No browser on this computer? Sign in with a device code.**
+instead of step 2. The card shows a code and, under it, the sign-in page's address. On a phone or
+another computer, open that address (type it, or copy it with the icon beside it) and enter the
+code.
 
 **Codex with an API key:**
 
