@@ -102,8 +102,9 @@ A card in the conversation says what happened and what to do:
   Settings, then send it again.
 - *Rate limited*: your plan or account has reached a limit. Wait a while, then choose **Send
   again**.
-- *Not started yet*: the conversation was just deleted, or brought back with Undo, and its files
-  are still being cleared away. Choose **Send again** in a moment.
+- *Not started yet*: the conversation's working files are still being cleared away, because a copy
+  of the project open beside this one deleted it, or you just brought it back with **Undo**. Choose
+  **Send again** in a moment.
 - *Key refused*, *No key saved*, *Sign-in expired* or *Program not found*: choose **Open
   Settings**, fix it there, then ask again.
 
