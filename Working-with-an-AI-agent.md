@@ -53,7 +53,8 @@ but no agent can read the model.
 ## What you need to connect an agent
 
 For now, agent access works on **macOS and Linux**, and connecting an agent takes Archforge's
-command-line tool, built from Archforge's source code. You start Archforge with agent access on,
+command-line tool, `archforge-cli`. The macOS and Linux packages carry it beside Archforge; if you
+build Archforge from its source code, build the tool too. You start Archforge with agent access on,
 then tell your agent where to find Archforge.
 
 [Working with an agent](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/07-agents.md)
