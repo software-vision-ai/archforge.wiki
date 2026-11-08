@@ -113,6 +113,8 @@ step: **[[Set up Chat]]**, then **[[Chat with an agent]]**.
 - Right-click a row in **Models** for **New ▸** on a package or a profile, and **New inside**, such
   as **New inside Order ▸**, on a class.
 - A static attribute or operation is now underlined on its card.
+- When Chat adds attributes or operations to a class, its card grows to show them, as it does when
+  you add them yourself. A card keeps its width and never shrinks by itself.
 
 ## Not sure which to use?
 
