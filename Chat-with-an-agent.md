@@ -35,7 +35,8 @@ Then its answer is written in. Nothing in your model changes: **Allow changes to
 off, so the agent can only read.
 
 The chips above the box, here your project, the *Commerce* diagram and *Order*, go with your
-question. Click a chip's × if it shouldn't.
+question. Click a chip's × if it shouldn't. A removed chip stays removed for this conversation,
+also when you open it again later; to have every chip back, start a new conversation.
 
 ## 3. Let it make a change
 
