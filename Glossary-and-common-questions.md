@@ -189,8 +189,8 @@ classes may use it.
 **Agent.** An AI assistant that works on your open model: Claude or Codex in the Chat panel, or one
 you connect from outside Archforge. See [[Chat with an agent]].
 
-**Agent access.** The way an agent reaches your model. Chat gets it only while a conversation runs
-and **Let Chat use the model** is on; the status bar then says *Chat is using the model*.
+**Agent access.** The way an agent reaches your model. Chat gets it only while a conversation runs;
+the status bar then says *Chat is using the model*.
 
 **Allow changes to the model.** The switch under Chat's box. Off, the agent can only read your
 model; on, it may change it too. It is off for every conversation you start or open again from
@@ -206,10 +206,12 @@ changed. Conversations are kept in the project.
 ask, and what the agent reads in your model, is sent there.
 
 **Secure store.** Where your system keeps passwords and keys: the macOS Keychain, or the Secret
-Service (such as GNOME Keyring or KWallet) on Linux.
+Service (such as GNOME Keyring or KWallet) on Linux. Archforge keeps your API keys there. A ChatGPT
+sign-in never goes there.
 
 **Sign in with ChatGPT.** A way to use Codex with your ChatGPT plan instead of an API key. The codex
-program keeps the sign-in itself.
+program keeps the sign-in in its own files, in Archforge's private settings folder, which other
+users of your computer can't open. It's an ordinary file there, not in the secure store.
 
 **Test message.** One short message, sent from **Settings ▸ AI Agents** with **Send test message**,
 to check that an agent answers. It uses a little of your plan or credit.

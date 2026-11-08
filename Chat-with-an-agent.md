@@ -12,8 +12,7 @@ Archforge, copy the project's `.archforge` folder first.
 2. In the narrow strip of icons on the right of the window, click the speech bubble at the top.
 
 The Chat panel opens on the right. If it says *No agent set up yet*, choose **Configure agent**:
-check that your default agent is set up and **Let Chat use the model** is on
-(**[[Set up Chat]]**).
+check that your default agent is set up (**[[Set up Chat]]**).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-chat-dark.png">
@@ -98,9 +97,6 @@ The manual lists exactly what is sent:
 A card in the conversation says what happened and what to do:
 
 - *Connection lost*: check your network, then choose **Send again**.
-- *Not sent*: **Let Chat use the model** was turned off before your question went. Turn it on in
-  Settings. If your question is back in the box, press Enter; otherwise choose **Send again** on
-  its card.
 - *Rate limited*: your plan or account has reached a limit. Wait a while, then choose **Send
   again**.
 - *Not started yet*: the conversation's working files are still being cleared away, because a copy

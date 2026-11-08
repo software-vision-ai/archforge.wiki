@@ -10,7 +10,8 @@ works as usual.
   doesn't include them; you install the one you want (step 1).
 - **An account with the agent's company**, which runs its AI model and charges for what you ask
   (step 2). Archforge itself is free and takes no part in that.
-- **On Linux**, a running Secret Service, such as GNOME Keyring or KWallet, to keep an API key.
+- **On Linux**, a running Secret Service, such as GNOME Keyring or KWallet, to keep an API key. A
+  ChatGPT sign-in works without one.
 
 ## 1. Install the agent's program
 
@@ -80,28 +81,29 @@ code.
 
 Archforge keeps your API keys in your system's secure store, the macOS Keychain or the Secret
 Service on Linux, and nowhere else: never in a project, never in a file of its own. Afterwards it
-shows only the key's last four characters. A ChatGPT sign-in is kept by the codex program itself.
+shows only the key's last four characters.
 
-On Linux without a Secret Service, an API key can't be saved, but **Sign in with ChatGPT** still
-works: the codex program then keeps the sign-in in its own files, readable by you alone.
+A ChatGPT sign-in is kept by the codex program itself, in its own files in Archforge's private
+settings folder, on macOS and Linux alike. Other users of your computer can't open that folder. The
+sign-in never goes in the Keychain or the Secret Service, so **Sign in with ChatGPT** works on
+Linux without a Secret Service too. It's an ordinary file, though: programs you run can read it,
+and backups of your home folder include it. **Sign out** removes it.
 
-## 4. Let Chat use the model
+## 4. Choose the default agent
 
-1. At the top of the page, set **Default agent** to the agent you set up.
-2. Turn **Let Chat use the model** on.
+At the top of the page, set **Default agent** to the agent you set up.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-ai-agents-dark.png">
-  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-ai-agents-light.png" alt="Settings, AI Agents: Default agent Claude; the Claude card with a saved API key ending in 4F2a and the model Sonnet; the Codex card signed in with ChatGPT; Let Chat use the model turned on." width="100%">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-ai-agents-light.png" alt="Settings, AI Agents: Default agent Claude; the Claude card with a saved API key ending in 4F2a and the model Sonnet; the Codex card signed in with ChatGPT." width="100%">
 </picture>
 
-*Both agents set up, and Let Chat use the model on.*
+*Both agents set up.*
 
-This switch lets Chat read the model of the project you have open. While it's off, no conversation
-sends anything: turning it off stops a reply under way, and the panel then says *Let Chat use the
-model is off, so nothing is sent*. Chat still can't change anything until you allow it in a
-conversation. While a conversation uses the model, the status bar at the bottom right says *Chat is
-using the model*; otherwise it says *Agent access off*.
+Chat is ready as soon as the default agent is: its program is found, and a key is saved or it is
+signed in. A conversation reads the model of the project you have open, but can't change anything
+until you allow it in that conversation. While a conversation uses the model, the status bar at the
+bottom right says *Chat is using the model*; otherwise it says *Agent access off*.
 
 ## 5. Check that it works
 

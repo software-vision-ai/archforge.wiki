@@ -15,7 +15,7 @@ is about that, and about handing an agent work with Generate.
   ⌘Z (Ctrl Z) takes back any of them.
 - **You decide when an agent may connect.** An agent outside Archforge can reach it only when you
   start Archforge with agent access turned on, and only from your own computer. Chat reads your
-  model only after you turn on **Let Chat use the model**, and changes it only where you allow
+  model only while a conversation you asked in runs, and changes it only where you allow
   changes.
 
 Once an agent is connected, ask it in your own words, for example: *"Add a table Invoice to the
