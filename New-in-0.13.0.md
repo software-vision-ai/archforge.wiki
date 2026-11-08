@@ -44,7 +44,8 @@ turn. Step by step: [Link three classes at once](Associations-that-say-more#link
 
 Every payment is made by card, by bank transfer or from a wallet, and only one way at once. A
 **generalization set** groups the generalizations to one class, and says whether they cover every
-case (**Complete**) and whether they may overlap (**Disjoint** or **Overlapping**).
+case (**Complete** or **Incomplete**) and whether they may overlap (**Disjoint** or
+**Overlapping**).
 
 Select the generalizations, right-click one, and choose **Create generalization set…**. Step by
 step: [Group the kinds of a class](Group-kinds-and-nest-types#group-the-kinds-of-a-class).
@@ -109,8 +110,8 @@ step: **[[Set up Chat]]**, then **[[Chat with an agent]]**.
 
 - The **Relationship** tool's menu has a third group, below a divider: **N-ary association** and
   **Template binding**.
-- Right-click a row in **Models** for **New ▸** on a package or a profile, and **New inside ▸** on
-  a class.
+- Right-click a row in **Models** for **New ▸** on a package or a profile, and **New inside**, such
+  as **New inside Order ▸**, on a class.
 - A static attribute or operation is now underlined on its card.
 
 ## Not sure which to use?
