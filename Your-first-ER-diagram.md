@@ -20,8 +20,7 @@ Type *Shop* and press Enter.
 ## 2. Make the diagram
 
 1. Choose the **+** at the start of the tab strip in the middle. The **New diagram** dialog opens.
-2. Choose **ER diagram**. (If the dialog shows a card for each kind of diagram, choose the
-   **ER diagram** card and then **Continue**.)
+2. Choose the **ER diagram** card, then **Continue**.
 3. Choose the schema *Shop*, name the diagram *Shop schema*, and choose **Create**.
 
 The empty diagram opens in its tab, with its tools in a bar at the bottom.
