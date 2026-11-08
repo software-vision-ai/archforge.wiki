@@ -99,14 +99,19 @@ A card in the conversation says what happened and what to do:
 
 - *Connection lost*: check your network, then choose **Send again**.
 - *Not sent*: **Let Chat use the model** was turned off before your question went. Turn it on in
-  Settings, then send it again.
+  Settings. If your question is back in the box, press Enter; otherwise choose **Send again** on
+  its card.
 - *Rate limited*: your plan or account has reached a limit. Wait a while, then choose **Send
   again**.
 - *Not started yet*: the conversation's working files are still being cleared away, because a copy
   of the project open beside this one deleted it, or you just brought it back with **Undo**. Choose
   **Send again** in a moment.
+- *Model not available*: your key or plan doesn't offer that model, or it is busy. With Claude,
+  choose another model in the badge in the box, then **Send again**. Codex has no other model to
+  choose: check your key or sign-in in Settings, or ask again later.
 - *Key refused*, *No key saved*, *Sign-in expired* or *Program not found*: choose **Open
   Settings**, fix it there, then ask again.
+- *No answer*: the agent stopped before answering. Choose **Send again**.
 
 When the agent's company doesn't answer, the reply says so in an amber line, *No answer from
 Claude's provider yet. Trying again…*, while the agent tries again for a while. If it gives up, one
