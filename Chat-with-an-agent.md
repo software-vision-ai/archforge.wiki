@@ -3,8 +3,8 @@ a change and take that change back. You need Chat set up first: **[[Set up Chat]
 with a class diagram works; the examples use the shop from **[[Your first class diagram]]**.
 
 A project made with Archforge 0.12 or earlier moves to a newer format with its first question,
-and 0.12 can't open it after that. If someone still uses 0.12 on it, copy the project's
-`.archforge` folder first.
+and Archforge 0.12 and earlier can't open it after that. If someone still opens it with an older
+Archforge, copy the project's `.archforge` folder first.
 
 ## 1. Open the Chat panel
 
@@ -117,8 +117,8 @@ When the agent's company doesn't answer, the reply says so in an amber line, *No
 Claude's provider yet. Trying again…*, while the agent tries again for a while. If it gives up, one
 of the cards above shows.
 
-**Stop**, the square in place of the send arrow, ends a reply at once; what was written so far
-stays.
+**Stop**, the square in place of the send arrow, ends a reply; what was written so far stays,
+marked as stopped.
 
 [When something goes wrong](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/07-agents.md#when-something-goes-wrong)
 in the manual covers every card.
