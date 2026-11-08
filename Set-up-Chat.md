@@ -100,16 +100,15 @@ works: the codex program then keeps the sign-in in its own files, readable by yo
 This switch lets Chat read the model of the project you have open. While it's off, no conversation
 sends anything: turning it off stops a reply under way, and the panel then says *Let Chat use the
 model is off, so nothing is sent*. Chat still can't change anything until you allow it in a
-conversation. While a
-conversation uses the model, the status bar at the bottom right says *Chat is using the model*;
-otherwise it says *Agent access off*.
+conversation. While a conversation uses the model, the status bar at the bottom right says *Chat is
+using the model*; otherwise it says *Agent access off*.
 
 ## 5. Check that it works
 
 At the bottom of the page:
 
-- **Check connection** looks for the programs, their versions and your keys again. It's free and
-  sends nothing.
+- **Check connection** looks again for the programs, their versions, your keys and who Codex is
+  signed in as. It's free and sends nothing.
 - **Send test message** sends one short message, *Reply with the single word OK.*, to the default
   agent's company. It uses a little of your plan or credit. The page then says the agent answered,
   or why not.
