@@ -38,7 +38,8 @@ the details of what you selected on the right.*
 3. **[[Grow your class model]]**: add an enumeration, a data type, a primitive type, an
    interface and an association class to your classes, step by step.
 4. **Go further**, when your model needs it: the step-by-step pages for
-   [what is new in 0.13.0](#new-in-0130), below.
+   [what is new in 0.13.0](#new-in-0130), below, and
+   **[[Versions of your project]]**, to keep versions and look back at them.
 5. **Work with an AI agent**:
    - **[[Set up Chat]]**: install Claude or Codex, add your key or sign in, and let Chat use the
      model.
@@ -48,6 +49,17 @@ the details of what you selected on the right.*
      Generate.
 
 Most pages take a few minutes. The pages are also listed in the sidebar.
+
+## New in 0.14.0
+
+**Versions**: save a version of your project with a line that says what it is, look back at it,
+see what changed, restore it, and try an idea out on a branch. Your unsaved work stays safe while
+you look.
+
+- **[[Versions of your project]]**: what each of these does, in short.
+- The manual's chapter
+  [Versions](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md)
+  covers every screen and message.
 
 ## New in 0.13.0
 
@@ -86,7 +98,7 @@ association classes, and more facts about each attribute.
 
 The [user manual](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/README.md)
 covers every screen and option: the workspace, packages, the database details, skills, Chat and
-agent access.
+agent access, and versions.
 This guide links to its chapters where they go further.
 
 Something doesn't work, or doesn't look like the pictures? See

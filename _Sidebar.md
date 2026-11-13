@@ -10,6 +10,10 @@
 - [[Working with an AI agent]]
 - [[Glossary and common questions]]
 
+**New in 0.14.0**
+
+- [[Versions of your project]]
+
 **New in 0.13.0**
 
 - [[What's new in 0.13.0|New-in-0.13.0]]

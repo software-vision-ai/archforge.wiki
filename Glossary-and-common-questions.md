@@ -1,6 +1,7 @@
 This page explains the words you meet on a class diagram, in plain language, and answers the
 questions people new to UML often ask. The words of Chat are in
-[Chat and agents](#chat-and-agents). The examples come from the shop in
+[Chat and agents](#chat-and-agents), and those of versions in
+[Versions and branches](#versions-and-branches). The examples come from the shop in
 [[Your first class diagram]] and [[Grow your class model]], and from the pages on what is
 [[new in 0.13.0|New-in-0.13.0]]. When Archforge refuses a change, see
 [When Archforge refuses a change](#when-archforge-refuses-a-change) at the end.
@@ -219,6 +220,49 @@ to check that an agent answers. It uses a little of your plan or credit.
 **Turn.** One question in a conversation and everything it caused. Everything a turn changed is one
 step you can undo, as long as nothing else changed the model meanwhile.
 
+### Versions and branches
+
+These words need no knowledge of Dolt, Git or SQL. See [[Versions of your project]].
+
+**After.** In a comparison, where you arrive: your current work, or the later version.
+
+**Autosave.** Archforge writing each change to the project a moment after you make it, so a crash
+doesn't lose it. What autosave writes is not a version.
+
+**Before.** In a comparison, where you start from: your last version, or an earlier one.
+
+**Branch.** A separate line of work in the same project, with its own versions, unsaved work and
+conversations. Every project starts with one, `main`. Branches can't be merged.
+
+**Compare.** The page that sets two versions, or a version and your current work, side by side.
+
+**Current work.** The project as it stands now: what you see and change in the window.
+
+**Description.** The line that says what a version is, such as *Added Customer*. Anyone with a copy
+of the project can read it.
+
+**History.** The list of a project's versions, newest first, in **Versions**.
+
+**Layout change.** A change to one diagram alone, such as a box moved. The model stays as it was.
+
+**Model change.** A change to an element, such as a class renamed. It reaches every diagram that
+draws the element.
+
+**Read only.** How a version shows while you view it: you can look, but not change anything.
+
+**Restore.** Making an earlier version your current work again. It is saved as a new version, and
+every later version stays.
+
+**Unsaved changes.** What you changed since your last version. The status bar says so.
+
+**Version.** The whole project as it stood at one moment, saved with a description. Going on
+working never changes it.
+
+**Version chip.** The control in the bar at the top, left of search, that says *Current work* or
+the version you are viewing. Click it for the list of versions.
+
+**Working changes.** The list, in **Versions**, of what changed since your last version.
+
 ## Common questions
 
 ### What is the difference between an interface and a class?
@@ -348,6 +392,17 @@ A class that binds a template gets its members from the template: Archforge does
 Yes. ⌘Z (Ctrl Z) undoes any step, and ⇧⌘Z (Ctrl Shift Z) redoes it. That includes what Chat
 changed: everything one question changed is one step, as long as nothing else changed the model
 while the agent answered.
+
+### Is my unsaved work safe while I look at an old version?
+
+Yes. Viewing a version changes neither your current work nor your versions. Your unsaved changes,
+open tabs and undo steps wait until you choose **Back to current work**. See
+[[Versions of your project]].
+
+### Can I join two branches together?
+
+No. Branches can't be merged: work on one branch doesn't reach another. The **Compare** page shows
+how two branches differ.
 
 ### What does Chat send, and to whom?
 

@@ -60,7 +60,7 @@ between saves. Saving keeps a *version* of the project: press ⌘S (Ctrl S), or 
 **File ▸ Save**.
 
 Until you save, the status bar at the bottom says *Unsaved changes*. Afterwards it says
-**Saved**.
+**Saved**. What versions are, and how to look back at them: [[Versions of your project]].
 
 ## 6. Close and come back
 
