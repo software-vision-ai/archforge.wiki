@@ -14,6 +14,7 @@
 
 - [[Versions of your project]]
 - [[Your first version]]
+- [[Before and After]]
 
 **New in 0.13.0**
 

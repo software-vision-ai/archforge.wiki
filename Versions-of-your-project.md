@@ -90,7 +90,7 @@ A diagram can change in two ways. A *model change* is about the elements it draw
 renamed; it reaches every diagram that draws that class. A *layout change* is about that diagram
 alone, such as a box moved.
 
-More in the manual:
+To try both step by step on the *Customer* example, see [[Before and After]]. More in the manual:
 [See what changed](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#see-what-changed)
 and
 [A model change or a layout change](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#a-model-change-or-a-layout-change).
@@ -135,6 +135,8 @@ and
 ## Next
 
 - Step by step, from your first change to your current work again: **[[Your first version]]**.
+- Step by step, Before and After, and a moved box against a renamed attribute:
+  **[[Before and After]]**.
 - Every screen and option for versions: the manual's chapter
   [Versions](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md).
 - Look up a word: **[[Glossary and common questions]]**.

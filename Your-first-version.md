@@ -80,8 +80,8 @@ The centre sets your last version beside your current work. On the right it says
 shows it. Click the project's name at the top of the centre to close it.
 
 **Before** is where you start from, here your last version, and **After** is where you arrive, here
-your current work. The manual explains them, and the **Compare** page that sets any two versions
-side by side, in [See what changed](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#see-what-changed).
+your current work. [[Before and After]] goes on from here: a changed element side by side, the
+**Compare** page that sets any two versions side by side, and a moved box.
 
 ## 6. Visit an earlier version
 
@@ -145,8 +145,7 @@ To keep *email* too, save again: choose **Save version…** and call it *Added e
 - Other ways to view a version, such as ⌘[ (Ctrl [) to step to an older one:
   [View an earlier version](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#view-an-earlier-version)
   in the manual.
-- Why a moved box is a different change from a renamed class:
-  [A model change or a layout change](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#a-model-change-or-a-layout-change)
-  in the manual.
+- Compare two versions, and see why a moved box is a different change from a renamed attribute:
+  **[[Before and After]]**.
 - Look up a word: **[[Glossary and common questions]]**.
 - Back to **[[Home]]**.
