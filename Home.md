@@ -57,6 +57,8 @@ see what changed, restore it, and try an idea out on a branch. Your unsaved work
 you look.
 
 - **[[Versions of your project]]**: what each of these does, in short.
+- **[[Your first version]]**: step by step, save a version, see what changed, look back at it,
+  and return to your current work.
 - The manual's chapter
   [Versions](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md)
   covers every screen and message.

@@ -13,6 +13,7 @@
 **New in 0.14.0**
 
 - [[Versions of your project]]
+- [[Your first version]]
 
 **New in 0.13.0**
 

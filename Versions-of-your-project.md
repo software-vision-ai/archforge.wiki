@@ -13,6 +13,9 @@ where they first appear, and again in
 New to Archforge? Start with [[Getting started]] and [[Your first class diagram]], and come back
 here once your project holds something.
 
+To try it all step by step, from your first change to your current work again, see
+[[Your first version]].
+
 ## Your work and your versions
 
 Your **current work** is the project as it stands now: what you see and change in the window. A
@@ -131,6 +134,7 @@ and
 
 ## Next
 
+- Step by step, from your first change to your current work again: **[[Your first version]]**.
 - Every screen and option for versions: the manual's chapter
   [Versions](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md).
 - Look up a word: **[[Glossary and common questions]]**.
