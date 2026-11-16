@@ -39,27 +39,37 @@ The rows come in three groups, each with how many it holds:
 - **Diagrams**: a diagram that changed, or a box or line on one.
 - **Skills**: the skills kept in the project.
 
-When you add *email* to *Customer*, only *email* is listed, as Added. *Customer* itself isn't
-listed: a member that comes is counted once, on its own row.
+When you added *email* to *Customer*, *email* was listed as Added, but *Customer* itself wasn't: a
+member that comes is counted once, on its own row. *String*, and the package *Types* that holds it,
+were listed as Added too, because *email* was the project's first use of the type *String*.
 
 ## 1. Change an element
 
 1. On the diagram *Commerce*, click *Customer* to select it.
 2. In **Properties**, under **Attributes**, choose the pencil on *email*. Its editor opens.
-3. Change the name to *contact*, and press Enter.
+3. In **Name**, change *email* to *contact*, and press Enter.
 
-The status bar says *Unsaved changes*, and **Working changes** lists the attribute under
-**Model elements**, with **C** for Changed.
+The status bar says *Unsaved changes*, and **Working changes** lists the attribute by its new name,
+*contact*, under **Model elements**, with *Customer* at the end of where it is and **C** for
+Changed.
 
 ## 2. See it side by side
 
-1. Under **Working changes**, click the attribute's row.
+1. Under **Working changes**, click *contact*.
 
 The centre sets your last version beside your current work:
 
 - The summary at the top says *1 value changed* and *The name changed from email to contact.*
-- The **Before** card, headed *Last version*, shows *email*, marked with a tint and −.
+- The **Before** card, headed *Version of* and the date of *Added email*, shows *email*, marked
+  with a tint and −.
 - The **After** card, headed *Current work*, shows *contact*, marked with a tint and +.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-change-element-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-change-element-light.png" alt="contact open from Working changes: the summary 1 value changed and The name changed from email to contact; the Before card, headed Version of and a date, shows the attribute email tinted and marked −; the After card, headed Current work, shows contact tinted and marked +." width="100%">
+</picture>
+
+*The rename side by side: email on the Before card, contact on the After card.*
 
 An element that came or went says *This element was added* or *This element was removed* instead,
 and the side it isn't on says *Nothing here yet* or *Removed*. If another element connected to this
@@ -75,18 +85,25 @@ Click the project's name at the top of the centre to close it. Then save this ch
 the **Compare** page.
 
 1. In **History**, click *Added email*. Its details open in the centre, and **Changed items** lists
-   *email* as Added since *Added Customer*.
+   *Types*, *String* and *email*, each Added since *Added Customer*.
 2. Choose **Compare…**. The page starts with *Added email* as **Before** and your current work as
    **After**.
 3. Click the **Before** select and choose *Added Customer*. Click the **After** select and choose
    *Added email*.
 
-The page says *1 difference* and lists *email* as Added: going from *Added Customer* to
-*Added email* adds it.
+The page says *3 differences* and lists *Types*, *String* and *email* as Added: going from
+*Added Customer* to *Added email* adds them.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-compare-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-compare-light.png" alt="The Compare page with Before set to Added Customer and After to Added email: 3 differences, all model elements, Types, String and email each marked A; History lists Renamed email, Added email and Added Customer." width="100%">
+</picture>
+
+*Added Customer as Before and Added email as After: three things were added on the way.*
 
 4. Choose the button between the two selects. Pointing at it says **Swap Before and After**.
 
-Now *email* is Removed, since going from *Added email* back to *Added Customer* takes it away.
+Now the three are Removed, since going from *Added email* back to *Added Customer* takes them away.
 Swapping changes only how the differences are named, never your work or your versions. Put the
 older version on the left, as Before, to read the changes the way they happened.
 
@@ -97,12 +114,12 @@ Click the project's name at the top of the centre to close the page.
 1. On the diagram *Commerce*, press and hold on the box *Customer*, drag it to a new place, and let
    go.
 
-The status bar says *Unsaved changes*, and **Working changes** lists the change under **Diagrams**,
-not under **Model elements**.
+The status bar says *Unsaved changes*, and **Working changes** lists *Customer* under **Diagrams**,
+with the diagram *Commerce* at the end of where it is and **C**, not under **Model elements**.
 
 ## 5. A model change or a layout change
 
-1. Under **Working changes**, click the row under **Diagrams**.
+1. Under **Working changes**, click *Customer* under **Diagrams**.
 
 Two cards say what changed:
 
@@ -110,9 +127,16 @@ Two cards say what changed:
 - **Model** says *The model didn't change* and *Only the layout changed.*
 
 Under the cards, **Before** and **After** draw the diagram as it was on each side, at one zoom. Only
-the place of *Customer* differs, and the box has an outline and the word *Changed*. The two
-drawings move together: drag or scroll either to pan both, or click a side and press **0** to fit
-both again.
+the place of *Customer* differs, and on both sides the box has an outline and the word *Changed*
+above it. The two drawings move together: drag or scroll either to pan both, or click a side and
+press **0** to fit both again.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-change-diagram-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-change-diagram-light.png" alt="Customer open from Working changes under Diagrams: the Model card says The model didn't change and Only the layout changed; the Layout card says 1 box moved and names Customer; below, Before and After draw the box Customer in two places, outlined and marked Changed on each side." width="100%">
+</picture>
+
+*A layout change: only the place of Customer differs, and the model stays as it was.*
 
 A diagram shows part of the model, so it can change in two ways:
 

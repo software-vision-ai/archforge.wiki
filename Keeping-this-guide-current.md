@@ -6,7 +6,7 @@ refresh them when a feature changes.
 - **This wiki** is the short guide for newcomers: installing, a first project, a first diagram of
   each kind, growing the class model, a glossary, and working with an agent. A *What's new* page
   tours each release's new features, and short step-by-step pages, organised by what the reader
-  wants to do, take them further. Two pages set up and use Chat, and two introduce versions. It
+  wants to do, take them further. Two pages set up and use Chat, and three introduce versions. It
   leaves details to the manual, and links to its sections.
 - **One description of Archforge** is used everywhere: a software modelling tool, where class
   modelling is the first area and a system's databases are one more aspect of it. Say what exists
@@ -37,7 +37,14 @@ https://github.com/software-vision-ai/archforge/releases/latest/download/screens
   `guide-generalization-set`, `guide-final-leaf`, `guide-nested`, `guide-template`,
   `guide-template-binding`, `guide-profile` and `guide-stereotype`;
 - used by [[Set up Chat]] and [[Chat with an agent]]: `guide-ai-agents`,
-  `guide-ai-agents-install`, `guide-chat` and `guide-chat-changes`.
+  `guide-ai-agents-install`, `guide-chat` and `guide-chat-changes`;
+- used by [[Versions of your project]]: `guide-versions`, `guide-version-details`,
+  `guide-restore-ask` and `guide-branches`, the screens of the manual's
+  [Versions](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md)
+  chapter;
+- used by [[Your first version]] and [[Before and After]]: `guide-version-change`,
+  `guide-version-viewing`, `guide-change-element`, `guide-compare` and `guide-change-diagram`.
+  These follow the two pages' own project, *Versions tryout*, step by step.
 
 The class-model guide screens build up one example, the *Commerce* model of the manual's chapter
 [A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md),

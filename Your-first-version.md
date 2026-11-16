@@ -74,10 +74,22 @@ The status bar says *Unsaved changes* again, and the version chip shows its dot.
 1. Under **Working changes**, click *email*. It is listed under **Model elements**, with *Customer*
    at the end of where it is, and **A**.
 
+*Types* and *String* are listed above it, with **A** too. *email* is the project's first use of
+the type *String*, so *String*, and the package *Types* that holds it, came with it.
+
 The centre sets your last version beside your current work. On the right it says
 *Compared with the version of* and the date of *Added Customer*. The **Before** card says
 *Nothing here yet*: *email* wasn't in that version. The **After** card, headed *Current work*,
-shows it. Click the project's name at the top of the centre to close it.
+shows it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-change-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-change-light.png" alt="The project Versions tryout with email open from Working changes: Types, String and email listed under Model elements, each marked A; the summary This element was added; the Before card says Nothing here yet, and the After card, headed Current work, shows the attribute email; History lists Added Customer alone." width="100%">
+</picture>
+
+*email beside your last version: it is only on the After side.*
+
+Click the project's name at the top of the centre to close it.
 
 **Before** is where you start from, here your last version, and **After** is where you arrive, here
 your current work. [[Before and After]] goes on from here: a changed element side by side, the
@@ -91,6 +103,13 @@ your current work. [[Before and After]] goes on from here: a changed element sid
 The project now shows as it was in *Added Customer*: *Customer* has no *email*. A banner over the
 centre says *Viewing the version of*, the date, and *· Read only*, and the status bar says the same.
 The chip is tinted and shows the date, with **Back to current work** beside it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-viewing-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-viewing-light.png" alt="Viewing Added Customer in the project Versions tryout: a banner over the centre says Viewing the version of, a date and Read only, with Back to current work; the version chip at the top is tinted and shows the date; Customer has no attributes; Properties is marked Read only." width="100%">
+</picture>
+
+*Added Customer in view, read only: here Customer has no email.*
 
 A version you view is read only:
 

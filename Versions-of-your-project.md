@@ -39,6 +39,14 @@ In the left rail, choose **Versions**. **Working changes** lists what changed si
 version. Choose **Save version…**, type what this version is in **Description**, such as
 *Added Customer*, and choose **Save version**.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-versions-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-versions-light.png" alt="The Versions column open on the left of a class diagram: Working changes lists contact under Model elements and Customer under Diagrams, each marked C, with Save version… beside the heading; History lists Added email above Added Customer; the version chip at the top says Current work, with a dot." width="100%">
+</picture>
+
+*Versions: what changed since your last version, then your versions under History. The dot on
+the chip says you have unsaved changes.*
+
 To save at once, with no description, press ⌘S (Ctrl S). The description stays in the project's
 history, where anyone with a copy of the project can read it, so don't put anything secret in it.
 
@@ -50,6 +58,14 @@ More in the manual:
 **History**, under **Working changes**, lists your versions, newest first. Click one to see what it
 changed. Choose **View this version** to show the project as it was then. The version chip, in the
 bar at the top, does the same: it says *Current work* until you pick a version from its list.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-details-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-version-details-light.png" alt="The details of the version Added email in the centre: its date and author; the buttons View this version, Compare…, Restore this version… and Start a branch here…; three changed items, Types, String and email, each marked A; and Added Customer as the previous version." width="100%">
+</picture>
+
+*A version's details: what it changed since the version before it, and what you can do with
+it.*
 
 A version you view is *read only*: you can look, but not change it. You can open its diagrams,
 select, pan and zoom, read **Properties**, and read your Chat conversations. You can't edit the
@@ -102,8 +118,16 @@ Viewing only looks. To go on working from an earlier version, *restore* it: choo
 saved as a new version on top of the history.
 
 A restore only ever adds. Every later version stays in **History**, and you can restore any of them
-in turn. Unsaved changes are first saved as a version of their own, called *Before restoring*, so
-nothing is lost.
+in turn. Unsaved changes are first saved as a version of their own, called *Before restoring* and
+the date, so nothing is lost.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-restore-ask-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-restore-ask-light.png" alt="The question Restore this version? over the window, for the version Added Customer: a new version with its content is added on top of the history, the unsaved changes are saved first as a version called Before restoring and the date, and the buttons Cancel and Restore." width="100%">
+</picture>
+
+*Before a restore, Archforge says what it will do. Your unsaved changes become a version
+first.*
 
 More in the manual:
 [Restore a version](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/09-versions.md#restore-a-version).
@@ -114,6 +138,13 @@ A *branch* is a separate line of work in the same project. It keeps its own vers
 and conversations. Every project starts with one branch, `main`. Choose **+** next to **Branches**,
 at the top of **Versions**, to make one from your current work, and click a branch there to switch
 to it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-branches-dark.png">
+  <img src="https://github.com/software-vision-ai/archforge/releases/latest/download/screenshot-guide-branches-light.png" alt="Branches open at the top of Versions: main, and Contact details marked Current with a dot for its unsaved changes; History shows Renamed email to contact above the line Shared with main up to here; the version chip at the top names the branch Contact details." width="100%">
+</picture>
+
+*On the branch Contact details. The versions under the line are the ones it shares with main.*
 
 Work on one branch doesn't reach another: branches can't be merged. To see how two branches
 differ, compare with the other branch's latest version on the **Compare** page. Versions and
