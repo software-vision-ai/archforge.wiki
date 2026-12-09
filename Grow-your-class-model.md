@@ -4,7 +4,7 @@ and say how many of each product an order holds. Steps 3 to 9 each add one thing
 version 0.12.0.
 
 It takes about fifteen minutes. The manual's chapter
-[A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)
+[UML structure diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)
 builds the same example, with more detail. If a word is new to you, look it up in
 [[Glossary and common questions]].
 
@@ -30,7 +30,7 @@ If *Commerce* is still open in front of you, skip to **2. Know where things are*
    **Recent projects**.
 2. On the narrow strip at the far left of the window, choose **Diagrams**, the top icon. The
    column beside the strip now lists your diagrams.
-3. Under **Class diagrams**, choose *Commerce*. It opens in its tab in the middle.
+3. Under **UML structure diagrams**, choose *Commerce*. It opens in its tab in the middle.
 4. On the same strip, choose **Models**, the icon below **Diagrams**. The column now lists your
    model again.
 

@@ -21,7 +21,7 @@ Mac, and Control and Enter elsewhere.
 
 1. Choose the **+** at the start of the row of tabs in the middle of the window. The
    **New diagram** dialog opens.
-2. Choose the **Class diagram** card, then **Continue**.
+2. Choose the **UML structure diagram** card, then **Continue**.
 3. In **Name**, type *Commerce*.
 4. Leave **Package** as it is. It shows your project's name: the package that holds everything
    in your project. Archforge makes it for you.
@@ -121,5 +121,5 @@ it.
 - Model the database behind these classes: **[[Your first ER diagram]]**.
 - Ask an agent to extend the model: **[[Working with an AI agent]]**.
 - Operations' parameters, generalizations, dependencies, packages and their own diagrams:
-  [A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)
+  [UML structure diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)
   in the manual.

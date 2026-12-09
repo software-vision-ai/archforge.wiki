@@ -25,7 +25,7 @@ You define a template once. To use it, see [2. Bind it](#2-bind-it).
 
 1. Choose the **+** at the start of the row of tabs in the middle of the window. The
    **New diagram** dialog opens.
-2. Choose the **Class diagram** card, then **Continue**.
+2. Choose the **UML structure diagram** card, then **Continue**.
 3. In **Name**, type *Storage*.
 4. Choose **Create**.
 5. Choose the classifier tool (its tooltip says **Class**), and click on the canvas.

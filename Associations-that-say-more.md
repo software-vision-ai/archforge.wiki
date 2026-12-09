@@ -71,7 +71,7 @@ You draw it on a new diagram, so the legs have room.
 
 1. Choose the **+** at the start of the row of tabs in the middle of the window. The
    **New diagram** dialog opens.
-2. Choose the **Class diagram** card, then **Continue**.
+2. Choose the **UML structure diagram** card, then **Continue**.
 3. In **Name**, type *Recommendations*.
 4. Choose **Create**.
 5. Drag *Customer*'s row from **Models** onto the canvas, towards the top left.

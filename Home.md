@@ -7,7 +7,7 @@ screen as it happens, and you can undo any of them.
 
 Today a model can hold two aspects of a system:
 
-- **Its classes**, on UML class diagrams: classes with their attributes and operations, grouped
+- **Its classes**, on UML structure diagrams: classes with their attributes and operations, grouped
   in packages, and the relationships between them. A class diagram also holds interfaces,
   enumerations, data types and primitive types, templates, rules, and your own stereotypes. Class
   modelling is where Archforge's development started.

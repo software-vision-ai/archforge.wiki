@@ -53,7 +53,7 @@ https://github.com/software-vision-ai/archforge/releases/latest/download/screens
   These follow the two pages' own project, *Versions tryout*, step by step.
 
 The class-model guide screens build up one example, the *Commerce* model of the manual's chapter
-[A first UML class model](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md),
+[UML structure diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md),
 so `guide-result` shows that chapter's finished model, its rules included. Each page shows the
 light picture, or the dark one when the reader's system is set to dark, as the README does.
 
