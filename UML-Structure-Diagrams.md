@@ -179,12 +179,14 @@ More in the manual:
 ## 6. Take a card off a diagram or delete a package
 
 On a diagram, Delete takes a card off, and the element stays in the model. **Delete from the
-model…** asks first, then deletes the element from the model and from every diagram.
+model…**, ⇧Delete (Shift+Delete), asks first, then deletes the element from the model and from
+every diagram.
 
 1. Select *Payments*'s card on the overview and press Delete. The card leaves this diagram only.
    *Payments* is still in **Models**, and *Sales*'s diagram still shows it.
 2. Press ⌘Z (Ctrl Z) to bring the card back.
-3. Right-click *Payments*'s card and choose **Delete from the model…**.
+3. With *Payments*'s card still selected, press ⇧Delete (Shift+Delete). A package's card has no
+   right-click menu, so on the canvas this key is how you delete a package from the model.
 
 Archforge asks first, and says what will happen:
 
