@@ -37,8 +37,8 @@ the details of what you selected on the right.*
      relationship between them.
 3. **[[Grow your class model]]**: add an enumeration, a data type, a primitive type, an
    interface and an association class to your classes, step by step.
-4. **Go further**, when your model needs it: the step-by-step pages for
-   [what is new in 0.13.0](#new-in-0130), below, and
+4. **Go further**, when your model needs it: **[[UML Structure Diagrams]]**, to build a model in
+   packages, the step-by-step pages for [what is new in 0.13.0](#new-in-0130), below, and
    **[[Versions of your project]]**, to keep versions and look back at them.
 5. **Work with an AI agent**:
    - **[[Set up Chat]]**: install Claude or Codex, add your key or sign in, and let Chat use the
@@ -49,6 +49,21 @@ the details of what you selected on the right.*
      Generate.
 
 Most pages take a few minutes. The pages are also listed in the sidebar.
+
+## New in 0.15.0
+
+**Packages on UML structure diagrams**: show packages and classes from anywhere in the model on one
+diagram, choose which diagram a package opens, and join packages with dependencies, imports and
+merges. Effective contents show all that a package holds in the end, and where each part comes
+from.
+
+- **[[UML Structure Diagrams]]**: step by step, build a shop in packages, from its first package to
+  what one of them holds in the end.
+- The manual's chapter
+  [UML structure diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md)
+  covers every screen and message. Its
+  [Walk through a shop in packages](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#walk-through-a-shop-in-packages)
+  builds the same shop.
 
 ## New in 0.14.0
 

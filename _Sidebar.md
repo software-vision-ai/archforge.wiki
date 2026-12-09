@@ -10,6 +10,10 @@
 - [[Working with an AI agent]]
 - [[Glossary and common questions]]
 
+**New in 0.15.0**
+
+- [[UML Structure Diagrams]]
+
 **New in 0.14.0**
 
 - [[Versions of your project]]
