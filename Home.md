@@ -38,8 +38,9 @@ the details of what you selected on the right.*
 3. **[[Grow your class model]]**: add an enumeration, a data type, a primitive type, an
    interface and an association class to your classes, step by step.
 4. **Go further**, when your model needs it: **[[UML Structure Diagrams]]**, to build a model in
-   packages, the step-by-step pages for [what is new in 0.13.0](#new-in-0130), below, and
-   **[[Versions of your project]]**, to keep versions and look back at them.
+   packages, **[[Object Diagrams]]**, to check your classes against a real example, the step-by-step
+   pages for [what is new in 0.13.0](#new-in-0130), below, and **[[Versions of your project]]**, to
+   keep versions and look back at them.
 5. **Work with an AI agent**:
    - **[[Set up Chat]]**: install Claude or Codex, add your key or sign in, and let Chat use the
      model.
@@ -49,6 +50,17 @@ the details of what you selected on the right.*
      Generate.
 
 Most pages take a few minutes. The pages are also listed in the sidebar.
+
+## New in 0.16.0
+
+**Object diagrams**: show one real example of your classes, with objects, their values and the links
+between them. Archforge reports where an example no longer fits its classes.
+
+- **[[Object Diagrams]]**: step by step, build five small examples, from one value to objects that
+  hold other objects.
+- The manual's
+  [Walk through five object diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#walk-through-five-object-diagrams)
+  builds the same five.
 
 ## New in 0.15.0
 

@@ -29,7 +29,7 @@ earlier version stored doesn't open, so build such a model again in a new projec
 ## 1. Build the shop's packages
 
 1. Choose the **+** at the start of the row of tabs, then the **UML structure diagram** card and
-   **Continue**.
+   **Continue**. Keep the **Class diagram** card, and choose **Continue** again.
 2. In **Name**, type *Commerce platform*. Leave **Package** as it is, and choose **Create**. The
    diagram's package is the *root package*, which has the project's name.
 3. Choose the **Package** tool (the folder) in the toolbar, and click near the top left of the
@@ -112,7 +112,7 @@ dimmed.*
 only *Order* and *Payments* there, give *Sales* a second diagram and make it the default.
 
 1. Choose the **+** at the start of the row of tabs, then the **UML structure diagram** card and
-   **Continue**.
+   **Continue**. Keep the **Class diagram** card, and choose **Continue** again.
 2. In **Name**, type *Sales overview*. In **Package**, choose *Sales*. Choose **Create**.
 3. Drag *Order*'s row from **Models** onto the new diagram, then *Payments*'s row to the right of
    *Order*.

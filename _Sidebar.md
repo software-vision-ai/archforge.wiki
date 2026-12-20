@@ -10,6 +10,10 @@
 - [[Working with an AI agent]]
 - [[Glossary and common questions]]
 
+**New in 0.16.0**
+
+- [[Object Diagrams]]
+
 **New in 0.15.0**
 
 - [[UML Structure Diagrams]]

@@ -42,6 +42,9 @@ https://github.com/software-vision-ai/archforge/releases/latest/download/screens
   `guide-effective-sources` and `guide-effective-stale`. These follow the manual's
   [Walk through a shop in packages](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#walk-through-a-shop-in-packages),
   on its own *Commerce platform* project;
+- used by [[Object Diagrams]]: `guide-object-value`, `guide-object-slots`, `guide-object-link`,
+  `guide-object-slot-row` and `guide-object-slot-path`. These follow the manual's
+  [Walk through five object diagrams](https://github.com/software-vision-ai/archforge/blob/main/docs/manual/05-uml-class-model.md#walk-through-five-object-diagrams);
 - used by [[Set up Chat]] and [[Chat with an agent]]: `guide-ai-agents`,
   `guide-ai-agents-install`, `guide-chat` and `guide-chat-changes`;
 - used by [[Versions of your project]]: `guide-versions`, `guide-version-details`,

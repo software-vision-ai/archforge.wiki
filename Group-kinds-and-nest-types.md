@@ -27,7 +27,8 @@ page builds on it too.
 
 1. Choose the **+** at the start of the row of tabs in the middle of the window. The
    **New diagram** dialog opens.
-2. Choose the **UML structure diagram** card, then **Continue**.
+2. Choose the **UML structure diagram** card, then **Continue**. Keep the **Class diagram** card,
+   and choose **Continue** again.
 3. In **Name**, type *Payments*.
 4. Choose **Create**.
 5. Choose the classifier tool (its tooltip says **Class**), and click near the top of the canvas.

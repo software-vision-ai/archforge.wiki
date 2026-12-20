@@ -21,7 +21,8 @@ Mac, and Control and Enter elsewhere.
 
 1. Choose the **+** at the start of the row of tabs in the middle of the window. The
    **New diagram** dialog opens.
-2. Choose the **UML structure diagram** card, then **Continue**.
+2. Choose the **UML structure diagram** card, then **Continue**. Keep the **Class diagram** card,
+   and choose **Continue** again.
 3. In **Name**, type *Commerce*.
 4. Leave **Package** as it is. It shows your project's name: the package that holds everything
    in your project. Archforge makes it for you.

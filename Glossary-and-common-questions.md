@@ -95,6 +95,9 @@ says the class keeps the interface's promise: *Order* realizes *Payable*.
 **No redefinition (leaf)** in its editor, and the card shows `{leaf}` after it. A class can be
 leaf too. Not the same as final: see [[Static, final and leaf|Static-final-and-leaf]].
 
+**Link.** A line that joins two objects, as an association joins their classes. *Don* is linked to
+*Josh*. See [[Object Diagrams]].
+
 **Literal.** One of the names in an enumeration's list, such as *Paid*.
 
 **Member.** An attribute or an operation of a class, or a literal of an enumeration.
@@ -116,6 +119,9 @@ with a leg to each. *recommends* joins *Customer*, *Product* and *Catalog*. See
 
 **Nested classifier.** A type that a class owns, rather than a package. *OrderStatus*, nested in
 *Order*, is listed under *Order* in **Models**. See [[Group kinds and nest types]].
+
+**Object.** One example of a class on an object diagram, such as *Don*, a *Person*. UML calls it an
+*instance specification*. See [[Object Diagrams]].
 
 **Operation.** Something an instance can do, such as paying. On a card it reads as
 `pay() : Boolean`: its name, `()`, then its *return type*, what it gives back.
@@ -156,6 +162,12 @@ You name the member it replaces under **Redefines** in the attribute's editor.
 
 **Role.** The name an association's end has, as seen from the other class: a customer's
 *orders*.
+
+**Slot.** An object's place for one attribute of its class. It holds a value: a text, a number or
+another object. See [[Object Diagrams]].
+
+**Snapshot.** The objects, values and links of one moment. An object diagram shows a snapshot, or a
+part of one.
 
 **Specialise.** To be a more specific kind of another element. *CardPayment* specialises
 *Payment*: a generalization runs from it to *Payment*.
